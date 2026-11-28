@@ -11437,5 +11437,36 @@
   "lng": -2.9442831,
   "direccion": "Avenida Abandoibarra 4, Bilbao"
  },
- "arrea kanpezu|bilbao": null
+ "arrea kanpezu|bilbao": null,
+ "crujiente|alicante": null,
+ "calle jesuita josé hernández pérez, 1, molina de segura (murcia)|murcia": null,
+ "salón felipe ii|alicante": null,
+ "thepaellafactory|valencia": null,
+ "importante|castellón": null,
+ "delightphuquoc com|gijón": null,
+ "cruzpampa asador|valencia": null,
+ "salvaje american burger|vitoria": {
+  "lat": 42.8522284,
+  "lng": -2.665224,
+  "direccion": "Calle Hortaleza, Vitoria"
+ },
+ "milka es|gijón": null,
+ "burek|madrid": null,
+ "a lo cardoner|málaga": null,
+ "pizzería ciao|dos hermanas": {
+  "lat": 37.2833511,
+  "lng": -5.9244959,
+  "direccion": "Calle Botica 6, Dos Hermanas"
+ },
+ "puro|granada": null,
+ "prozis|murcia": null,
+ "mmclinic medicinaestetica|madrid": null,
+ "c/ nava y grimón, 18|la laguna": {
+  "lat": 28.4900934,
+  "lng": -16.3130922,
+  "direccion": "Calle Nava y Grimón, La Cuesta"
+ },
+ "ferrerorocher es|teruel": null,
+ "dulcemaria brunch|zaragoza": null,
+ "taberna nonnetta|madrid": null
 }
