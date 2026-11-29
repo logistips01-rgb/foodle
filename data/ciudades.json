@@ -2,12 +2,12 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1743
+  "n": 1750
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 854
+  "n": 867
  },
  {
   "nombre": "Zaragoza",
@@ -17,7 +17,7 @@
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 783
+  "n": 786
  },
  {
   "nombre": "Málaga",
@@ -25,19 +25,19 @@
   "n": 435
  },
  {
-  "nombre": "Alicante",
-  "slug": "alicante",
-  "n": 303
- },
- {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 302
+  "n": 307
+ },
+ {
+  "nombre": "Alicante",
+  "slug": "alicante",
+  "n": 305
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 287
+  "n": 288
  },
  {
   "nombre": "Murcia",
@@ -52,7 +52,12 @@
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 109
+  "n": 110
+ },
+ {
+  "nombre": "Córdoba",
+  "slug": "cordoba",
+  "n": 105
  },
  {
   "nombre": "Granada",
@@ -60,24 +65,19 @@
   "n": 105
  },
  {
-  "nombre": "Córdoba",
-  "slug": "cordoba",
-  "n": 104
- },
- {
   "nombre": "Castellón",
   "slug": "castellon",
   "n": 96
  },
  {
+  "nombre": "Vitoria",
+  "slug": "vitoria",
+  "n": 94
+ },
+ {
   "nombre": "Santander",
   "slug": "santander",
   "n": 93
- },
- {
-  "nombre": "Vitoria",
-  "slug": "vitoria",
-  "n": 92
  },
  {
   "nombre": "Gran Canaria",
@@ -120,6 +120,11 @@
   "n": 55
  },
  {
+  "nombre": "Logroño",
+  "slug": "logrono",
+  "n": 51
+ },
+ {
   "nombre": "Girona",
   "slug": "girona",
   "n": 51
@@ -130,19 +135,14 @@
   "n": 51
  },
  {
-  "nombre": "Logroño",
-  "slug": "logrono",
+  "nombre": "Oviedo",
+  "slug": "oviedo",
   "n": 50
  },
  {
   "nombre": "Vigo",
   "slug": "vigo",
   "n": 50
- },
- {
-  "nombre": "Oviedo",
-  "slug": "oviedo",
-  "n": 49
  },
  {
   "nombre": "Tarragona",
@@ -205,6 +205,11 @@
   "n": 31
  },
  {
+  "nombre": "Dos Hermanas",
+  "slug": "dos-hermanas",
+  "n": 31
+ },
+ {
   "nombre": "León",
   "slug": "leon",
   "n": 31
@@ -213,11 +218,6 @@
   "nombre": "Cartagena",
   "slug": "cartagena",
   "n": 31
- },
- {
-  "nombre": "Dos Hermanas",
-  "slug": "dos-hermanas",
-  "n": 30
  },
  {
   "nombre": "Burgos",
@@ -250,14 +250,14 @@
   "n": 25
  },
  {
-  "nombre": "Huelva",
-  "slug": "huelva",
+  "nombre": "Teruel",
+  "slug": "teruel",
   "n": 24
  },
  {
-  "nombre": "Teruel",
-  "slug": "teruel",
-  "n": 23
+  "nombre": "Huelva",
+  "slug": "huelva",
+  "n": 24
  },
  {
   "nombre": "Torrevieja",
@@ -300,14 +300,14 @@
   "n": 18
  },
  {
-  "nombre": "Getafe",
-  "slug": "getafe",
+  "nombre": "Fuenlabrada",
+  "slug": "fuenlabrada",
   "n": 17
  },
  {
-  "nombre": "Fuenlabrada",
-  "slug": "fuenlabrada",
-  "n": 16
+  "nombre": "Getafe",
+  "slug": "getafe",
+  "n": 17
  },
  {
   "nombre": "Jávea",

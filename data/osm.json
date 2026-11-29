@@ -11468,5 +11468,66 @@
  },
  "ferrerorocher es|teruel": null,
  "dulcemaria brunch|zaragoza": null,
- "taberna nonnetta|madrid": null
+ "taberna nonnetta|madrid": null,
+ "auditorio joaquín sabina|fuenlabrada": {
+  "lat": 40.2864023,
+  "lng": -3.7726211,
+  "direccion": "Camino de Getafe, Fuenlabrada"
+ },
+ "calle de las huertas, 18, madrid|madrid": {
+  "lat": 40.4138245,
+  "lng": -3.7000901,
+  "direccion": "Calle de las Huertas 18, Madrid"
+ },
+ "dimanche|madrid": null,
+ "can punyetes gracia|barcelona": {
+  "lat": 41.3987014,
+  "lng": 2.1596859,
+  "direccion": "Carrer de Francisco Giner 8,10, Barcelona"
+ },
+ "carrer dels arcs, 5, barcelona|barcelona": {
+  "lat": 41.3844673,
+  "lng": 2.1750046,
+  "direccion": "Carrer dels Arcs 5, Barcelona"
+ },
+ "bosc encantat|barcelona": null,
+ "carrer dels arcs, 5|barcelona": {
+  "lat": 41.3844673,
+  "lng": 2.1750046,
+  "direccion": "Carrer dels Arcs 5, Barcelona"
+ },
+ "lentrecôte barcelona|barcelona": null,
+ "chengdu|barcelona": {
+  "lat": 41.3921537,
+  "lng": 2.1699304,
+  "direccion": "Carrer de Roger de Llúria 35, Barcelona"
+ },
+ "en la estación de liziba|barcelona": null,
+ "también se llama ilamatepec y|barcelona": null,
+ "c/ mallorca, 321, barcelona|barcelona": {
+  "lat": 41.3978815,
+  "lng": 2.1677623,
+  "direccion": "Carrer de Mallorca 321, Barcelona"
+ },
+ "elkano jatetxea|barcelona": null,
+ "la cova by santamaría|valencia": null,
+ "plaza periodista ros belda, 6 (zona aragón)|valencia": null,
+ "magicbox espana|madrid": null,
+ "frente al bioparc|valencia": null,
+ "torre sevilla|sevilla": {
+  "lat": 37.3913107,
+  "lng": -6.010293,
+  "direccion": "Calle Inca Garcilaso, Sevilla"
+ },
+ "bagueteria dmonic|sevilla": null,
+ "catering el auditorio|sevilla": null,
+ "abra riojaalavesa|vitoria": null,
+ "errementariena kalea|bilbao": null,
+ "abarrotados|oviedo": null,
+ "calle ginés cartagena, 22, benidorm, cerca de la estación de tram|benidorm": null,
+ "restaurante da nené|alicante": {
+  "lat": 38.4017662,
+  "lng": -0.4377769,
+  "direccion": "Calle Juan Sebastián Elcano, San Juan de Alicante"
+ }
 }
