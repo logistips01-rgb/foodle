@@ -11529,5 +11529,68 @@
   "lat": 38.4017662,
   "lng": -0.4377769,
   "direccion": "Calle Juan Sebastián Elcano, San Juan de Alicante"
- }
+ },
+ "gaby bissoli|madrid": null,
+ "natury cakes|barcelona": null,
+ "albailelatemprana|oviedo": null,
+ "barrio de arganzuela madrid|madrid": {
+  "lat": 40.3914469,
+  "lng": -3.6902448,
+  "direccion": "Madrid"
+ },
+ "puerto deportivo de gijón|gijón": {
+  "lat": 43.5459375,
+  "lng": -5.6681067,
+  "direccion": "Muelle La Madera, Gijón"
+ },
+ "pareja|málaga": null,
+ "jjsotot|málaga": null,
+ "calle francisco cano, 2, 📌los boliches, fuengirola|fuengirola": {
+  "lat": 36.5512568,
+  "lng": -4.6152045,
+  "direccion": "Calle Francisco Cano, Fuengirola"
+ },
+ "pieces of málaga|málaga": null,
+ "tita rita|almería": null,
+ "bar partido comunista|sanlúcar de barrameda": {
+  "lat": 36.7752002,
+  "lng": -6.3527593,
+  "direccion": "Calle Cárcel, Sanlúcar de Barrameda"
+ },
+ "finisterre|a coruña": null,
+ "freestyleworldtour|zaragoza": null,
+ "skyscanner es|teruel": null,
+ "bodegas borsao|zaragoza": null,
+ "50003 zaragoza|zaragoza": {
+  "lat": 41.6572852,
+  "lng": -0.8889205,
+  "direccion": "Zaragoza"
+ },
+ "churrería la fama|zaragoza": {
+  "lat": 41.6558999,
+  "lng": -0.8797968,
+  "direccion": "Calle de Prudencio 25, Zaragoza"
+ },
+ "michelinguide|motril": null,
+ "mont bar|barcelona": {
+  "lat": 41.3862444,
+  "lng": 2.1618234,
+  "direccion": "Carrer de la Diputació, Barcelona"
+ },
+ "restaurantes|madrid": null,
+ "museo reina sofía|madrid": {
+  "lat": 40.4080495,
+  "lng": -3.6944216,
+  "direccion": "Calle de Santa Isabel 52, Madrid"
+ },
+ "carrer d’anna tugas, 40, 08917 badalona, barcelona|badalona": {
+  "lat": 41.4552663,
+  "lng": 2.2280012,
+  "direccion": "Carrer d'Anna Tugas, Badalona"
+ },
+ "roberto vfx|madrid": null,
+ "rooftop lírico|madrid": null,
+ "theconceptvigo|vigo": null,
+ "lovrenbeauty|madrid": null,
+ "exclusivos|barcelona": null
 }

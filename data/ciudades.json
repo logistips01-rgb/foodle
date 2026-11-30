@@ -2,17 +2,17 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1750
+  "n": 1765
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 867
+  "n": 872
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 800
+  "n": 807
  },
  {
   "nombre": "Valencia",
@@ -22,7 +22,7 @@
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 435
+  "n": 439
  },
  {
   "nombre": "Sevilla",
@@ -42,7 +42,7 @@
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 212
+  "n": 213
  },
  {
   "nombre": "Pamplona",
@@ -57,12 +57,12 @@
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 105
+  "n": 106
  },
  {
   "nombre": "Granada",
   "slug": "granada",
-  "n": 105
+  "n": 106
  },
  {
   "nombre": "Castellón",
@@ -97,7 +97,7 @@
  {
   "nombre": "A Coruña",
   "slug": "a-coruna",
-  "n": 72
+  "n": 73
  },
  {
   "nombre": "Santiago de Compostela",
@@ -107,7 +107,7 @@
  {
   "nombre": "Gijón",
   "slug": "gijon",
-  "n": 60
+  "n": 61
  },
  {
   "nombre": "Sabadell",
@@ -118,6 +118,16 @@
   "nombre": "Ibiza",
   "slug": "ibiza",
   "n": 55
+ },
+ {
+  "nombre": "Oviedo",
+  "slug": "oviedo",
+  "n": 52
+ },
+ {
+  "nombre": "Vigo",
+  "slug": "vigo",
+  "n": 51
  },
  {
   "nombre": "Logroño",
@@ -135,14 +145,9 @@
   "n": 51
  },
  {
-  "nombre": "Oviedo",
-  "slug": "oviedo",
-  "n": 50
- },
- {
-  "nombre": "Vigo",
-  "slug": "vigo",
-  "n": 50
+  "nombre": "Huesca",
+  "slug": "huesca",
+  "n": 45
  },
  {
   "nombre": "Tarragona",
@@ -150,14 +155,9 @@
   "n": 45
  },
  {
-  "nombre": "Huesca",
-  "slug": "huesca",
-  "n": 44
- },
- {
   "nombre": "Tenerife",
   "slug": "tenerife",
-  "n": 43
+  "n": 44
  },
  {
   "nombre": "Elche",
@@ -180,6 +180,11 @@
   "n": 37
  },
  {
+  "nombre": "Salamanca",
+  "slug": "salamanca",
+  "n": 35
+ },
+ {
   "nombre": "Leganés",
   "slug": "leganes",
   "n": 35
@@ -188,11 +193,6 @@
   "nombre": "Mallorca",
   "slug": "mallorca",
   "n": 34
- },
- {
-  "nombre": "Salamanca",
-  "slug": "salamanca",
-  "n": 33
  },
  {
   "nombre": "Cáceres",
@@ -230,14 +230,24 @@
   "n": 29
  },
  {
+  "nombre": "Badalona",
+  "slug": "badalona",
+  "n": 28
+ },
+ {
   "nombre": "Jerez",
   "slug": "jerez",
   "n": 27
  },
  {
-  "nombre": "Badalona",
-  "slug": "badalona",
-  "n": 27
+  "nombre": "Almería",
+  "slug": "almeria",
+  "n": 26
+ },
+ {
+  "nombre": "Teruel",
+  "slug": "teruel",
+  "n": 25
  },
  {
   "nombre": "Barakaldo",
@@ -245,19 +255,14 @@
   "n": 25
  },
  {
-  "nombre": "Almería",
-  "slug": "almeria",
-  "n": 25
- },
- {
-  "nombre": "Teruel",
-  "slug": "teruel",
-  "n": 24
- },
- {
   "nombre": "Huelva",
   "slug": "huelva",
   "n": 24
+ },
+ {
+  "nombre": "Fuengirola",
+  "slug": "fuengirola",
+  "n": 21
  },
  {
   "nombre": "Torrevieja",
@@ -277,11 +282,6 @@
  {
   "nombre": "Orihuela",
   "slug": "orihuela",
-  "n": 20
- },
- {
-  "nombre": "Fuengirola",
-  "slug": "fuengirola",
   "n": 20
  },
  {
@@ -413,6 +413,11 @@
   "nombre": "Gandía",
   "slug": "gandia",
   "n": 11
+ },
+ {
+  "nombre": "Sanlúcar de Barrameda",
+  "slug": "sanlucar-de-barrameda",
+  "n": 10
  },
  {
   "nombre": "Soria",
