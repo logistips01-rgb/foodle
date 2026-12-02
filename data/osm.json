@@ -11592,5 +11592,159 @@
  "rooftop lírico|madrid": null,
  "theconceptvigo|vigo": null,
  "lovrenbeauty|madrid": null,
- "exclusivos|barcelona": null
+ "exclusivos|barcelona": null,
+ "burdeos|san sebastián": null,
+ "carrer de sant pau 12, barcelona|barcelona": null,
+ "se llama cloud eye|barcelona": null,
+ "barons bar|barcelona": null,
+ "hotel el palace|barcelona": {
+  "lat": 41.3890696,
+  "lng": 2.1671823,
+  "direccion": "Gran Via de les Corts Catalanes, Barcelona"
+ },
+ "valencia y alrededores|valencia": null,
+ "rte martinot|valencia": null,
+ "street by roberts|valencia": null,
+ "c/ del comte de montornès, 6, 46980, paterna, valencia|valencia": null,
+ "lolaysusviajes|teruel": null,
+ "c/de josep benlliure, 42|valencia": {
+  "lat": 39.4647159,
+  "lng": -0.330801,
+  "direccion": "Calle José Benlliure 42, Valencia"
+ },
+ "alhacena|valencia": null,
+ "abuelaynieta|madrid": null,
+ "bluerocket toys|madrid": null,
+ "talleres en valencia y madrid|valencia": null,
+ "calle san josé, 2, 03410 biar, alicante|alicante": null,
+ "carrer del doctor sanchis sivera, 7, extramurs, 46008 valència|valencia": {
+  "lat": 39.4692542,
+  "lng": -0.3853797,
+  "direccion": "Calle del Doctor Sanchís Sivera 7, Valencia"
+ },
+ "las setas|tomares": null,
+ "ineed granada|granada": null,
+ "hermandad de la milagrosa|sevilla": null,
+ "plaza de la encarnación|bilbao": {
+  "lat": 43.2536237,
+  "lng": -2.9209601,
+  "direccion": "Plaza de La Encarnación, Bilbao"
+ },
+ "preguntarles|bilbao": null,
+ "quehacerbilbao|bilbao": null,
+ "me gusta|barakaldo": null,
+ "calle bailen, 37 bilbao|bilbao": {
+  "lat": 43.256871,
+  "lng": -2.9299737,
+  "direccion": "Calle Bailén 37, Bilbao"
+ },
+ "culinarium|bilbao": {
+  "lat": 43.2613084,
+  "lng": -2.9383063,
+  "direccion": "Calle Ercilla 35, Bilbao"
+ },
+ "urumi|bilbao": null,
+ "galant bilbao|bilbao": null,
+ "leonidas|san sebastián": {
+  "lat": 43.3174551,
+  "lng": -1.9840115,
+  "direccion": "Calle Mondragón, San Sebastián"
+ },
+ "dondecomer|madrid": null,
+ "03501 benidorm, alicante|benidorm": {
+  "lat": 38.5375027,
+  "lng": -0.1312475,
+  "direccion": "Benidorm"
+ },
+ "calle arquitecto morell, 16, alicante|alicante": {
+  "lat": 38.3421353,
+  "lng": -0.4924288,
+  "direccion": "Calle Arquitecto Morell, Alicante"
+ },
+ "carnesorigen rc|alicante": null,
+ "circonavidad castellon|castellón": null,
+ "avinguda de castelló, 13, benicàssim|benicàssim": null,
+ "vilafamés|castellón": null,
+ "c/ michel faraday, 26, nave 3, periurbano, rural, 33211 gijón, asturias|gijón": null,
+ "tokyo alicante|alicante": {
+  "lat": 38.3628001,
+  "lng": -0.4302203,
+  "direccion": "Glorieta Deportista Paqui Veza, Alicante"
+ },
+ "mecànic pizza|sant cugat": {
+  "lat": 41.4745732,
+  "lng": 2.0829413,
+  "direccion": "Carrer de Sant Esteve 6, Sant Cugat del Vallès"
+ },
+ "taberna a caixa|vigo": null,
+ "dónde encontrarlos|a coruña": null,
+ "la bahía malagueña|málaga": null,
+ "roscón del king|málaga": null,
+ "avenida de las américas, 29, alhaurín de la torre (málaga)|málaga": null,
+ "cooking sam|murcia": {
+  "lat": 37.9881818,
+  "lng": -1.1272177,
+  "direccion": "Calle Puerta Nueva, Murcia"
+ },
+ "palacio de canedo|león": null,
+ "nueva apertura en salamanca|salamanca": null,
+ "worldtravelchallenge|málaga": null,
+ "verano del 84|zaragoza": null,
+ "queso roncal|utebo": null,
+ "calle blancas, zaragoza|zaragoza": null,
+ "calle luis buñuel, 1, 50180 utebo, zaragoza|utebo": {
+  "lat": 41.7062235,
+  "lng": -0.9958222,
+  "direccion": "Calle Luis Buñuel, Utebo"
+ },
+ "karlos arguinano|zarautz": null,
+ "sentada|madrid": null,
+ "c/ río tormes, 13, 28947 fuenlabrada, madrid|fuenlabrada": {
+  "lat": 40.270252,
+  "lng": -3.7535171,
+  "direccion": "Calle del Río Tormes 13, Fuenlabrada"
+ },
+ "regalo|huelva": null,
+ "larayua|madrid": null,
+ "casa alberto|madrid": {
+  "lat": 40.4138199,
+  "lng": -3.7001224,
+  "direccion": "Calle de las Huertas 18, Madrid"
+ },
+ "centro cultural daoíz y velarde|madrid": {
+  "lat": 40.4018021,
+  "lng": -3.6770305,
+  "direccion": "Plaza de Daoíz y Velarde, Madrid"
+ },
+ "cecotecbeauty|madrid": null,
+ "calle de samaniego 5, madrid|madrid": {
+  "lat": 40.4467156,
+  "lng": -3.5858906,
+  "direccion": "Calle de Samaniego, Madrid"
+ },
+ "c/ avila, 19 de #barcelona|barcelona": {
+  "lat": 41.3943617,
+  "lng": 2.1986542,
+  "direccion": "Carrer d'Àvila 19, Barcelona"
+ },
+ "h83|barcelona": {
+  "lat": 41.3825802,
+  "lng": 2.177073,
+  "direccion": "Barcelona"
+ },
+ "muntaner|barcelona": {
+  "lat": 41.398649,
+  "lng": 2.1428285,
+  "direccion": "Via Augusta, Barcelona"
+ },
+ "avenida de la catedral|barcelona": {
+  "lat": 41.3781196,
+  "lng": 2.1807974,
+  "direccion": "Moll de la Fusta, Barcelona"
+ },
+ "passeig de gràcia, 109, barcelona|barcelona": {
+  "lat": 41.3907191,
+  "lng": 2.1664179,
+  "direccion": "Passeig de Gràcia (lateral Llobregat), Barcelona"
+ }
 }
