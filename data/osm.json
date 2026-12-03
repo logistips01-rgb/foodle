@@ -11746,5 +11746,62 @@
   "lat": 41.3907191,
   "lng": 2.1664179,
   "direccion": "Passeig de Gràcia (lateral Llobregat), Barcelona"
+ },
+ "casamuseonuriapla|barcelona": null,
+ "obradorreal|valencia": null,
+ "sorpresaa|alicante": null,
+ "jardines la cartuja|valencia": null,
+ "46022 valencia)|valencia": {
+  "lat": 39.4757398,
+  "lng": -0.3409754,
+  "direccion": "Valencia"
+ },
+ "bescuitmcv|valencia": null,
+ "dermacol es|córdoba": null,
+ "plasticosur s a|sevilla": null,
+ "andalucia turismo|granada": {
+  "lat": 37.1772367,
+  "lng": -3.5946533,
+  "direccion": "Calle Santa Ana, Granada"
+ },
+ "jauregibarria jatetxea|bilbao": null,
+ "raggú|orihuela": null,
+ "jijona|alicante": null,
+ "arahy|madrid": {
+  "lat": 40.4196532,
+  "lng": -3.6898222,
+  "direccion": "Calle de Alcalá 58, Madrid"
+ },
+ "carrer del rosselló, 231, barcelona|barcelona": {
+  "lat": 41.3939142,
+  "lng": 2.1579619,
+  "direccion": "Carrer del Rosselló 231, Barcelona"
+ },
+ "nueva dirección|santiago de compostela": null,
+ "piedrabuena|ciudad real": null,
+ "ferrerorocher es|málaga": null,
+ "museodelanis rute|córdoba": null,
+ "crater tenerife|huesca": null,
+ "lapanxadelbou restaurant|terrassa": null,
+ "isaac claver|huesca": null,
+ "la prensa|huesca": null,
+ "silvestre|zaragoza": {
+  "lat": 41.6481857,
+  "lng": -0.8639335,
+  "direccion": "Calle de Silvestre Pérez, Zaragoza"
+ },
+ "28850 torrejón|torrejón": {
+  "lat": 40.4465375,
+  "lng": -3.4758045,
+  "direccion": "Torrejón de Ardoz"
+ },
+ "bakko|madrid": null,
+ "la baja|madrid": null,
+ "xihuramen c|salamanca": null,
+ "ekobistro|madrid": null,
+ "recoletos|madrid": {
+  "lat": 40.4243637,
+  "lng": -3.6857429,
+  "direccion": "Madrid"
  }
 }
