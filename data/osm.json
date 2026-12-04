@@ -11803,5 +11803,78 @@
   "lat": 40.4243637,
   "lng": -3.6857429,
   "direccion": "Madrid"
- }
+ },
+ "lorealistarspain|madrid": null,
+ "solidere|madrid": null,
+ "c/ de santiago de compostela, n-30, la vaguada (madrid)|santiago de compostela": null,
+ "c/ correu vell, 8|barcelona": {
+  "lat": 41.3815548,
+  "lng": 2.1797645,
+  "direccion": "Carrer del Correu Vell 8, Barcelona"
+ },
+ "c/ de la cisa, 136 de premià de dalt|barcelona": null,
+ "laneta|barcelona": null,
+ "festivalmarimuntanya|cambrils": null,
+ "ravatxol rx|valencia": null,
+ "c/ de sagunt, 23, la saïdia, 46009, valencia|valencia": {
+  "lat": 39.4830941,
+  "lng": -0.3750894,
+  "direccion": "Calle de Sagunto 23, Valencia"
+ },
+ "c/ del hospital, 18, ciutat vella, 46001, valencia|valencia": {
+  "lat": 39.4710147,
+  "lng": -0.3816044,
+  "direccion": "Calle del Hospital 18, Valencia"
+ },
+ "lart del sucre|valencia": null,
+ "chollos|alicante": null,
+ "vitruviacafe|vigo": null,
+ "hesperiacordoba|córdoba": null,
+ "street food córdoba|córdoba": {
+  "lat": 37.9026066,
+  "lng": -4.8728295,
+  "direccion": "PR-A 343 Vereda de Trassierra, Córdoba"
+ },
+ "cc lagoh|sevilla": null,
+ "elmiradordealba|sevilla": null,
+ "deliciousmartha|vitoria": null,
+ "hayedo y cascada de belaustegi|bilbao": null,
+ "topak fotografia gastronomica|san sebastián": null,
+ "03502 benidorm, alicante|benidorm": {
+  "lat": 38.5467865,
+  "lng": -0.1363046,
+  "direccion": "Benidorm"
+ },
+ "ds mecanica integral|alicante": null,
+ "pacu|torrevieja": {
+  "lat": 37.9755578,
+  "lng": -0.6730726,
+  "direccion": "Paseo Marítimo Juan Aparicio 16, Torrevieja"
+ },
+ "calle de aragón 21, bajo d, orihuela|orihuela": null,
+ "king papas|castellón": null,
+ "calle amaya, 2, pamplona|pamplona": {
+  "lat": 42.8154025,
+  "lng": -1.6406271,
+  "direccion": "Calle Amaya 2, Pamplona"
+ },
+ "just italia trattoria|madrid": null,
+ "en plena naturaleza|málaga": null,
+ "sonriendosepuedeganar|granada": null,
+ "ni mihita|granada": {
+  "lat": 37.1841751,
+  "lng": -3.6082483,
+  "direccion": "Calle Doctor Jaime García Royo 8, Granada"
+ },
+ "igpajomoradodelaspedroneras|córdoba": null,
+ "𝐀𝐯𝐞𝐧𝐢𝐝𝐚 𝐝𝐞𝐥 𝐌𝐞𝐝𝐢𝐭𝐞𝐫𝐫𝐚𝐧𝐞𝐨|almería": {
+  "lat": 36.8685739,
+  "lng": -2.3120282,
+  "direccion": "Almería"
+ },
+ "copy link|gran canaria": null,
+ "restaurante los morunos|albacete": null,
+ "second djs|zaragoza": null,
+ "ia mujer|zaragoza": null,
+ "kaseo real|barcelona": null
 }
