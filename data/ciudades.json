@@ -2,22 +2,22 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1800
+  "n": 1817
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 893
- },
- {
-  "nombre": "Zaragoza",
-  "slug": "zaragoza",
-  "n": 815
+  "n": 905
  },
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 813
+  "n": 822
+ },
+ {
+  "nombre": "Zaragoza",
+  "slug": "zaragoza",
+  "n": 818
  },
  {
   "nombre": "Málaga",
@@ -25,24 +25,29 @@
   "n": 450
  },
  {
-  "nombre": "Sevilla",
-  "slug": "sevilla",
-  "n": 320
- },
- {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 319
+  "n": 325
+ },
+ {
+  "nombre": "Sevilla",
+  "slug": "sevilla",
+  "n": 322
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 299
+  "n": 302
  },
  {
   "nombre": "Murcia",
   "slug": "murcia",
   "n": 217
+ },
+ {
+  "nombre": "Córdoba",
+  "slug": "cordoba",
+  "n": 115
  },
  {
   "nombre": "Pamplona",
@@ -53,11 +58,6 @@
   "nombre": "Benidorm",
   "slug": "benidorm",
   "n": 113
- },
- {
-  "nombre": "Córdoba",
-  "slug": "cordoba",
-  "n": 112
  },
  {
   "nombre": "Granada",
@@ -72,17 +72,17 @@
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 95
+  "n": 97
  },
  {
   "nombre": "Santander",
   "slug": "santander",
-  "n": 94
+  "n": 95
  },
  {
   "nombre": "San Sebastián",
   "slug": "san-sebastian",
-  "n": 93
+  "n": 94
  },
  {
   "nombre": "Gran Canaria",
@@ -97,7 +97,7 @@
  {
   "nombre": "A Coruña",
   "slug": "a-coruna",
-  "n": 75
+  "n": 77
  },
  {
   "nombre": "Santiago de Compostela",
@@ -150,14 +150,14 @@
   "n": 51
  },
  {
+  "nombre": "Tenerife",
+  "slug": "tenerife",
+  "n": 47
+ },
+ {
   "nombre": "Tarragona",
   "slug": "tarragona",
   "n": 45
- },
- {
-  "nombre": "Tenerife",
-  "slug": "tenerife",
-  "n": 44
  },
  {
   "nombre": "Elche",
@@ -170,6 +170,11 @@
   "n": 41
  },
  {
+  "nombre": "Valladolid",
+  "slug": "valladolid",
+  "n": 40
+ },
+ {
   "nombre": "Marbella",
   "slug": "marbella",
   "n": 38
@@ -177,11 +182,6 @@
  {
   "nombre": "Salamanca",
   "slug": "salamanca",
-  "n": 37
- },
- {
-  "nombre": "Valladolid",
-  "slug": "valladolid",
   "n": 37
  },
  {
@@ -195,13 +195,13 @@
   "n": 35
  },
  {
-  "nombre": "León",
-  "slug": "leon",
-  "n": 33
- },
- {
   "nombre": "Cáceres",
   "slug": "caceres",
+  "n": 34
+ },
+ {
+  "nombre": "León",
+  "slug": "leon",
   "n": 33
  },
  {
@@ -260,13 +260,13 @@
   "n": 25
  },
  {
-  "nombre": "Torrevieja",
-  "slug": "torrevieja",
-  "n": 22
- },
- {
   "nombre": "Orihuela",
   "slug": "orihuela",
+  "n": 23
+ },
+ {
+  "nombre": "Torrevieja",
+  "slug": "torrevieja",
   "n": 22
  },
  {
@@ -287,7 +287,7 @@
  {
   "nombre": "Toledo",
   "slug": "toledo",
-  "n": 20
+  "n": 21
  },
  {
   "nombre": "Talavera de la Reina",

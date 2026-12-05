@@ -11876,5 +11876,131 @@
  "restaurante los morunos|albacete": null,
  "second djs|zaragoza": null,
  "ia mujer|zaragoza": null,
- "kaseo real|barcelona": null
+ "kaseo real|barcelona": null,
+ "10695, cáceres|cáceres": {
+  "lat": 39.4745175,
+  "lng": -6.3716761,
+  "direccion": "Cáceres"
+ },
+ "calle de vallehermoso, 36, 28015 madrid|madrid": {
+  "lat": 40.4341738,
+  "lng": -3.7085513,
+  "direccion": "Calle de Vallehermoso 36, Madrid"
+ },
+ "char fuegoybrasas|tenerife": null,
+ "calle argumosa, 16 (lavapiés)|madrid": {
+  "lat": 40.4080318,
+  "lng": -3.6987658,
+  "direccion": "Calle de Argumosa 16, Madrid"
+ },
+ "mira el sol|madrid": {
+  "lat": 40.4074187,
+  "lng": -3.7055497,
+  "direccion": "Calle de Mira el Sol, Madrid"
+ },
+ "carrer d’aribau, 77, eixample, 08036 barcelona|barcelona": {
+  "lat": 41.3893622,
+  "lng": 2.1579106,
+  "direccion": "Carrer d'Aribau 77, Barcelona"
+ },
+ "c. de josé ortega y gasset, 55, salamanca, 28006 madrid|madrid": {
+  "lat": 40.4301241,
+  "lng": -3.6766817,
+  "direccion": "Calle de José Ortega y Gasset 55, Madrid"
+ },
+ "calle alcalá 225|madrid": {
+  "lat": 40.4300041,
+  "lng": -3.6653368,
+  "direccion": "Calle de Alcalá 225, Madrid"
+ },
+ "naturaleza encendida|madrid": null,
+ "paseo de las delicias, 61|madrid": {
+  "lat": 40.3993218,
+  "lng": -3.6921489,
+  "direccion": "Paseo de las Delicias 61, Madrid"
+ },
+ "estadio santiago bernabéu|madrid": {
+  "lat": 40.4530437,
+  "lng": -3.688197,
+  "direccion": "Calle del Padre Damián, Madrid"
+ },
+ "pescaderiamunicio|madrid": null,
+ "repoyo rebueno|a coruña": null,
+ "casa del abuelo|madrid": {
+  "lat": 40.4156774,
+  "lng": -3.7011963,
+  "direccion": "Calle de Núñez de Arce 5, Madrid"
+ },
+ "mikengocafe|valencia": null,
+ "calle de toledo, 170|toledo": null,
+ "calle de embajadores, 93, madrid|madrid": {
+  "lat": 40.4000896,
+  "lng": -3.6984029,
+  "direccion": "Calle de Embajadores 93, Madrid"
+ },
+ "calle del correo, 1 (puerta del sol)|madrid": {
+  "lat": 40.4163403,
+  "lng": -3.7034386,
+  "direccion": "Calle de San Ricardo 7, Madrid"
+ },
+ "buffet ya|barcelona": {
+  "lat": 41.3742805,
+  "lng": 2.1521989,
+  "direccion": "Plaça de l'Univers, Barcelona"
+ },
+ "carrer del comerç, 11, barcelona|barcelona": {
+  "lat": 41.3875517,
+  "lng": 2.1819157,
+  "direccion": "Carrer del Comerç 11, Barcelona"
+ },
+ "apuntad ciqikou|barcelona": null,
+ "llibreria sant jordi|barcelona": null,
+ "plaça de catalunya, 10|barcelona": {
+  "lat": 41.387931,
+  "lng": 2.1693922,
+  "direccion": "Plaça de Catalunya 10, Barcelona"
+ },
+ "carrer del comerç, 11 (born)|barcelona": {
+  "lat": 41.3875517,
+  "lng": 2.1819157,
+  "direccion": "Carrer del Comerç 11, Barcelona"
+ },
+ "campanar|valencia": {
+  "lat": 39.4814422,
+  "lng": -0.3946974,
+  "direccion": "Valencia"
+ },
+ "c/ de cuba, 79, l’eixample, 46006, valencia|valencia": {
+  "lat": 39.4580562,
+  "lng": -0.3741953,
+  "direccion": "Calle de Cuba 79, Valencia"
+ },
+ "lolaysusviajes|valencia": null,
+ "maison matcha|valencia": null,
+ "miralume es|alicante": null,
+ "origen cosmeticsc|valencia": null,
+ "palaciosgutierrez|córdoba": null,
+ "culturasevilla|sevilla": null,
+ "streetfood burger|córdoba": null,
+ "casapeque wines|vitoria": null,
+ "islandia|bilbao": null,
+ "zia kurtos|valladolid": null,
+ "www idiazabalgazta eus|valladolid": null,
+ "genevatourism|valladolid": null,
+ "el arenal|bilbao": {
+  "lat": 43.2758423,
+  "lng": -2.9566019,
+  "direccion": "Plaza Celestino María del Arena, Bilbao"
+ },
+ "paseo nuevo|san sebastián": {
+  "lat": 43.3270198,
+  "lng": -1.9886583,
+  "direccion": "Paseo Nuevo, San Sebastián"
+ },
+ "sopa|llanes": null,
+ "mono burger|bilbao": null,
+ "polígono 1, parcela 533, benimantell (alicante)|alicante": null,
+ "capritx home|orihuela": null,
+ "camino las torres, 6, villajoyosa|villajoyosa": null,
+ "menús de 40 y 55|alicante": null
 }
