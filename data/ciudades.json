@@ -2,27 +2,32 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1817
+  "n": 1824
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 905
- },
- {
-  "nombre": "Valencia",
-  "slug": "valencia",
-  "n": 822
+  "n": 913
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 818
+  "n": 832
+ },
+ {
+  "nombre": "Valencia",
+  "slug": "valencia",
+  "n": 830
  },
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 450
+  "n": 452
+ },
+ {
+  "nombre": "Sevilla",
+  "slug": "sevilla",
+  "n": 325
  },
  {
   "nombre": "Alicante",
@@ -30,24 +35,24 @@
   "n": 325
  },
  {
-  "nombre": "Sevilla",
-  "slug": "sevilla",
-  "n": 322
- },
- {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 302
+  "n": 303
  },
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 217
+  "n": 219
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
   "n": 115
+ },
+ {
+  "nombre": "Granada",
+  "slug": "granada",
+  "n": 114
  },
  {
   "nombre": "Pamplona",
@@ -60,19 +65,14 @@
   "n": 113
  },
  {
-  "nombre": "Granada",
-  "slug": "granada",
-  "n": 111
- },
- {
   "nombre": "Castellón",
   "slug": "castellon",
-  "n": 99
+  "n": 100
  },
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 97
+  "n": 98
  },
  {
   "nombre": "Santander",
@@ -87,7 +87,7 @@
  {
   "nombre": "Gran Canaria",
   "slug": "gran-canaria",
-  "n": 93
+  "n": 94
  },
  {
   "nombre": "Cádiz",
@@ -115,14 +115,14 @@
   "n": 56
  },
  {
-  "nombre": "Ibiza",
-  "slug": "ibiza",
+  "nombre": "Vigo",
+  "slug": "vigo",
   "n": 55
  },
  {
-  "nombre": "Vigo",
-  "slug": "vigo",
-  "n": 53
+  "nombre": "Ibiza",
+  "slug": "ibiza",
+  "n": 55
  },
  {
   "nombre": "Oviedo",
@@ -157,7 +157,7 @@
  {
   "nombre": "Tarragona",
   "slug": "tarragona",
-  "n": 45
+  "n": 46
  },
  {
   "nombre": "Elche",
@@ -195,14 +195,14 @@
   "n": 35
  },
  {
-  "nombre": "Cáceres",
-  "slug": "caceres",
+  "nombre": "León",
+  "slug": "leon",
   "n": 34
  },
  {
-  "nombre": "León",
-  "slug": "leon",
-  "n": 33
+  "nombre": "Cáceres",
+  "slug": "caceres",
+  "n": 34
  },
  {
   "nombre": "Cartagena",
@@ -222,7 +222,7 @@
  {
   "nombre": "Burgos",
   "slug": "burgos",
-  "n": 29
+  "n": 30
  },
  {
   "nombre": "Alcalá de Henares",
@@ -240,14 +240,14 @@
   "n": 28
  },
  {
-  "nombre": "Almería",
-  "slug": "almeria",
+  "nombre": "Teruel",
+  "slug": "teruel",
   "n": 27
  },
  {
-  "nombre": "Teruel",
-  "slug": "teruel",
-  "n": 26
+  "nombre": "Almería",
+  "slug": "almeria",
+  "n": 27
  },
  {
   "nombre": "Barakaldo",
@@ -260,8 +260,18 @@
   "n": 25
  },
  {
+  "nombre": "Ciudad Real",
+  "slug": "ciudad-real",
+  "n": 24
+ },
+ {
   "nombre": "Orihuela",
   "slug": "orihuela",
+  "n": 23
+ },
+ {
+  "nombre": "Fuengirola",
+  "slug": "fuengirola",
   "n": 23
  },
  {
@@ -272,16 +282,6 @@
  {
   "nombre": "Albacete",
   "slug": "albacete",
-  "n": 22
- },
- {
-  "nombre": "Ciudad Real",
-  "slug": "ciudad-real",
-  "n": 22
- },
- {
-  "nombre": "Fuengirola",
-  "slug": "fuengirola",
   "n": 22
  },
  {
@@ -310,6 +310,11 @@
   "n": 18
  },
  {
+  "nombre": "Santa Cruz de Tenerife",
+  "slug": "santa-cruz-de-tenerife",
+  "n": 17
+ },
+ {
   "nombre": "Getafe",
   "slug": "getafe",
   "n": 17
@@ -333,11 +338,6 @@
   "nombre": "Ávila",
   "slug": "avila",
   "n": 15
- },
- {
-  "nombre": "Santa Cruz de Tenerife",
-  "slug": "santa-cruz-de-tenerife",
-  "n": 14
  },
  {
   "nombre": "Alcorcón",

@@ -12002,5 +12002,102 @@
  "polígono 1, parcela 533, benimantell (alicante)|alicante": null,
  "capritx home|orihuela": null,
  "camino las torres, 6, villajoyosa|villajoyosa": null,
- "menús de 40 y 55|alicante": null
+ "menús de 40 y 55|alicante": null,
+ "casabirria fuengirola|fuengirola": null,
+ "balandret|valencia": {
+  "lat": 39.4639344,
+  "lng": -0.3235479,
+  "direccion": "Paseo de Neptuno, Valencia"
+ },
+ "tapas del gòtic|barcelona": {
+  "lat": 41.3818417,
+  "lng": 2.1745121,
+  "direccion": "Placeta del Pi 6, Barcelona"
+ },
+ "centro de ocio a laxe|vigo": null,
+ "parlamento de canarias|santa cruz de tenerife": {
+  "lat": 28.4676033,
+  "lng": -16.2520773,
+  "direccion": "Calle Teobaldo Power, Santa Cruz de Tenerife"
+ },
+ "polvorones|ciudad real": null,
+ "navidad2026|madrid": null,
+ "dehesadealmodovar|ciudad real": null,
+ "paseo del parque|málaga": {
+  "lat": 36.7202746,
+  "lng": -4.4133786,
+  "direccion": "Paseo del Parque, Málaga"
+ },
+ "19 11300 la línea de la concepción|sevilla": null,
+ "paseo alfonso x el sabio, murcia|murcia": null,
+ "julio verne|león": null,
+ "mordisco 56|málaga": null,
+ "lasucursal|valencia": null,
+ "lava|puerto de la cruz": {
+  "lat": 28.4150673,
+  "lng": -16.5454958,
+  "direccion": "Calle Valois, Puerto de la Cruz"
+ },
+ "mi habitacion favorita|zaragoza": {
+  "lat": 41.6543636,
+  "lng": -0.8777162,
+  "direccion": "Calle Espoz y Mina 33, Zaragoza"
+ },
+ "forbes es|zaragoza": null,
+ "c/ maría moliner 4|zaragoza": null,
+ "n260 entre ainsa y campo|zaragoza": null,
+ "c. de espoz y mina, 7, casco antiguo, zaragoza|zaragoza": {
+  "lat": 41.6552817,
+  "lng": -0.8793993,
+  "direccion": "Calle Espoz y Mina, Zaragoza"
+ },
+ "vici espana|zaragoza": null,
+ "espacio xplora de ibercaja banco|zaragoza": null,
+ "patio de la infanta|zaragoza": {
+  "lat": 41.6465785,
+  "lng": -0.8844684,
+  "direccion": "Calle de San Ignacio de Loyola, Zaragoza"
+ },
+ "plaza de colón (esquina serrano), madrid|madrid": {
+  "lat": 40.4626437,
+  "lng": -3.6867125,
+  "direccion": "Calle de Juan Ramón Jiménez, Madrid"
+ },
+ "calle de la princesa 13|madrid": {
+  "lat": 40.4256939,
+  "lng": -3.7130802,
+  "direccion": "Calle de la Princesa 13, Madrid"
+ },
+ "restaurante la hípica|madrid": {
+  "lat": 40.5422742,
+  "lng": -3.903834,
+  "direccion": "Calle de Chile, Las Rozas de Madrid"
+ },
+ "mercado de lanavidenaplazadespana|madrid": null,
+ "pasteleria|móstoles": {
+  "lat": 40.3318814,
+  "lng": -3.8628551,
+  "direccion": "Calle Miguel Ángel, Móstoles"
+ },
+ "relajarse|tarragona": null,
+ "villa quién|barcelona": null,
+ "diagonal mar|barcelona": {
+  "lat": 41.4096735,
+  "lng": 2.2157304,
+  "direccion": "Avinguda Diagonal 3, Barcelona"
+ },
+ "plaça odissea, maremagnum (port vell)|barcelona": null,
+ "la pajarera sky lounge|barcelona": null,
+ "haba artlab|barcelona": null,
+ "damura ramen|valencia": {
+  "lat": 39.4732605,
+  "lng": -0.3547807,
+  "direccion": "Calle de Caravaca 11, Valencia"
+ },
+ "46007 valencia)|valencia": {
+  "lat": 39.4606533,
+  "lng": -0.3861361,
+  "direccion": "Valencia"
+ },
+ "vinovalencia do|valencia": null
 }
