@@ -12099,5 +12099,61 @@
   "lng": -0.3861361,
   "direccion": "Valencia"
  },
- "vinovalencia do|valencia": null
+ "vinovalencia do|valencia": null,
+ "serguinhoo|madrid": null,
+ "teatro campos elíseos|bilbao": {
+  "lat": 43.2595844,
+  "lng": -2.9315177,
+  "direccion": "Calle Bertendona 3, Bilbao"
+ },
+ "www cabanasenlosarboles com|valladolid": null,
+ "lagranadinabrunch|getxo": null,
+ "cecile tremblay officiel|bilbao": null,
+ "ventalamuntanya|bilbao": null,
+ "ruthisrock|torrevieja": null,
+ "calle loaces, 5, orihuela|orihuela": {
+  "lat": 38.0850507,
+  "lng": -0.9444598,
+  "direccion": "Calle Loaces 5, Orihuela"
+ },
+ "recinto ferial los huertos|orihuela": {
+  "lat": 38.0877651,
+  "lng": -0.9374246,
+  "direccion": "Orihuela"
+ },
+ "novelda|alicante": null,
+ "calle cuenca, 40, arrancapins, valencia|valencia": {
+  "lat": 39.4672138,
+  "lng": -0.3859681,
+  "direccion": "Calle de Cuenca 40, Valencia"
+ },
+ "restaurant el serradet|barcelona": null,
+ "panettoneantonella|vitoria": null,
+ "fuenlabrada|fuenlabrada": {
+  "lat": 40.2948828,
+  "lng": -3.7837964,
+  "direccion": "Fuenlabrada"
+ },
+ "lacheesequeria|málaga": null,
+ "pasillo santa isabel|málaga": {
+  "lat": 36.7197461,
+  "lng": -4.4251094,
+  "direccion": "Pasillo de Santa Isabel, Málaga"
+ },
+ "torcadul|antequera": null,
+ "taberna la bola|madrid": null,
+ "nazaretnavarro|cartagena": null,
+ "portomarín|lugo": null,
+ "borja aldea|segovia": null,
+ "restaurante reinaxiv|segovia": null,
+ "volveremos|zaragoza": null,
+ "templum|teruel": null,
+ "c/ de la batalla del salado 16, 28045|madrid": {
+  "lat": 40.4024006,
+  "lng": -3.696198,
+  "direccion": "Calle de la Batalla del Salado 16, Madrid"
+ },
+ "teatro escondido|madrid": null,
+ "verydebarrio|madrid": null,
+ "bodegas valdepablo|zaragoza": null
 }

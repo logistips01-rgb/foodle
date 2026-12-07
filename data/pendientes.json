@@ -185094,9 +185094,11 @@
    "precio": "€",
    "precio_aprox": "6€/persona",
    "nivel": "rec",
-   "publi": false,
+   "publi": true,
    "casa": false,
-   "tags": []
+   "tags": [
+    "Publicidad"
+   ]
   }
  },
  {
@@ -186852,6 +186854,747 @@
    "dir_pie": null,
    "cocina": null,
    "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgo9QWAxKz1",
+  "url": "https://www.instagram.com/reel/Dgo9QWAxKz1/",
+  "creador": "neiva_cd",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": "Homavo",
+   "ig_local": "homavo.official",
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpzQuQgc46",
+  "url": "https://www.instagram.com/reel/DgpzQuQgc46/",
+  "creador": "guk_green",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgm520lqbBa",
+  "url": "https://www.instagram.com/p/Dgm520lqbBa/",
+  "creador": "guk_green",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgni95gipsc",
+  "url": "https://www.instagram.com/reel/Dgni95gipsc/",
+  "creador": "maikandfood",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": "Roamic Esim",
+   "ig_local": "roamic.esim",
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpMaPDIZNl",
+  "url": "https://www.instagram.com/reel/DgpMaPDIZNl/",
+  "creador": "viajaenunminuto",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnoY_ZO1uR",
+  "url": "https://www.instagram.com/reel/DgnoY_ZO1uR/",
+  "creador": "quehacerbilbao",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Menú degustación",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnGj93NiPn",
+  "url": "https://www.instagram.com/reel/DgnGj93NiPn/",
+  "creador": "lesvoyagesdelena",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgmbFiZozGu",
+  "url": "https://www.instagram.com/reel/DgmbFiZozGu/",
+  "creador": "bilbaotxiki",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Bilbao",
+   "zona": null,
+   "dir_pie": "Parque Jauregibarria",
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": "€",
+   "precio_aprox": "6€/persona",
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpSNsgIpyl",
+  "url": "https://www.instagram.com/reel/DgpSNsgIpyl/",
+  "creador": "comesaurios",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Bilbao",
+   "zona": "Casco Viejo",
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgncqBVjYwg",
+  "url": "https://www.instagram.com/p/DgncqBVjYwg/",
+  "creador": "sansebastianeatgirls",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "San Sebastián",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgn-xNxDCad",
+  "url": "https://www.instagram.com/p/Dgn-xNxDCad/",
+  "creador": "vaderuta.guias",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": "Gaztelur",
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnjN_9sZLq",
+  "url": "https://www.instagram.com/reel/DgnjN_9sZLq/",
+  "creador": "checkplans",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": true,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgkmLuPIN6h",
+  "url": "https://www.instagram.com/reel/DgkmLuPIN6h/",
+  "creador": "esterysusescapadas",
+  "fecha": "2026-12-05",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Orihuela",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgmsr6Hxr1d",
+  "url": "https://www.instagram.com/reel/Dgmsr6Hxr1d/",
+  "creador": "goloseros",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": "Aldi Espana",
+   "ig_local": "aldi.espana",
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnkVPaE1ji",
+  "url": "https://www.instagram.com/p/DgnkVPaE1ji/",
+  "creador": "viajandoaunnuevomundo",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpK8crCAXF",
+  "url": "https://www.instagram.com/p/DgpK8crCAXF/",
+  "creador": "lauratokill",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgpjz5BCFZ6",
+  "url": "https://www.instagram.com/p/Dgpjz5BCFZ6/",
+  "creador": "bocaviajera",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnGC_gCKMc",
+  "url": "https://www.instagram.com/p/DgnGC_gCKMc/",
+  "creador": "eselplanperfecto",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": "shein_spain",
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "top",
+   "publi": true,
+   "casa": false,
+   "tags": [
+    "Publicidad"
+   ]
+  }
+ },
+ {
+  "id": "DgpckqroitV",
+  "url": "https://www.instagram.com/reel/DgpckqroitV/",
+  "creador": "tetecg22",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": "shein_spain",
+   "ciudad": "Málaga",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": true,
+   "casa": false,
+   "tags": [
+    "Publicidad"
+   ]
+  }
+ },
+ {
+  "id": "DgnDnWeypKR",
+  "url": "https://www.instagram.com/reel/DgnDnWeypKR/",
+  "creador": "mariafraaile",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Salamanca",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgnp92eMtC0",
+  "url": "https://www.instagram.com/reel/Dgnp92eMtC0/",
+  "creador": "princesa_viajera",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": true,
+   "casa": false,
+   "tags": [
+    "Publicidad"
+   ]
+  }
+ },
+ {
+  "id": "DgpUHuRFblr",
+  "url": "https://www.instagram.com/p/DgpUHuRFblr/",
+  "creador": "oviedogastro",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Oviedo",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnrSR4jQQD",
+  "url": "https://www.instagram.com/p/DgnrSR4jQQD/",
+  "creador": "gina.ginger",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Street food",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgniX4ut4rh",
+  "url": "https://www.instagram.com/reel/DgniX4ut4rh/",
+  "creador": "enjoyzaragoza",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Zaragoza",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnCHNKtQKl",
+  "url": "https://www.instagram.com/reel/DgnCHNKtQKl/",
+  "creador": "enjoyzaragoza",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Zaragoza",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgphctEsy5F",
+  "url": "https://www.instagram.com/reel/DgphctEsy5F/",
+  "creador": "byanatika",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgp5n92xomk",
+  "url": "https://www.instagram.com/reel/Dgp5n92xomk/",
+  "creador": "massiveburger",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpgO87IhUC",
+  "url": "https://www.instagram.com/reel/DgpgO87IhUC/",
+  "creador": "bocamarts",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpEkdhCGzI",
+  "url": "https://www.instagram.com/p/DgpEkdhCGzI/",
+  "creador": "labuenavidaenzaragoza",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": "Tarazona",
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpMXvkxhIA",
+  "url": "https://www.instagram.com/reel/DgpMXvkxhIA/",
+  "creador": "madriddiferente",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnLY44BvOD",
+  "url": "https://www.instagram.com/reel/DgnLY44BvOD/",
+  "creador": "momento.madrid",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": null,
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgpSNJTuFY7",
+  "url": "https://www.instagram.com/reel/DgpSNJTuFY7/",
+  "creador": "cenandoconpablo",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": "Bocadillos",
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "DgnkPIuusgU",
+  "url": "https://www.instagram.com/reel/DgnkPIuusgU/",
+  "creador": "cenandoconpablo",
+  "fecha": "2026-12-06",
+  "sugerido": {
+   "nombre": null,
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": "€€",
+   "precio_aprox": "20€/persona",
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgp9F7uo2Vu",
+  "url": "https://www.instagram.com/reel/Dgp9F7uo2Vu/",
+  "creador": "victorprous",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": "Casa Florinda",
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": "Carretera AS-234, Km 12, 33190 Puerma, Asturias",
+   "cocina": null,
+   "local": "Restaurante a la carta",
+   "precio": null,
+   "precio_aprox": null,
+   "nivel": "rec",
+   "publi": false,
+   "casa": false,
+   "tags": []
+  }
+ },
+ {
+  "id": "Dgpjbn9oJ0o",
+  "url": "https://www.instagram.com/reel/Dgpjbn9oJ0o/",
+  "creador": "breakfastalwayswins",
+  "fecha": "2026-12-07",
+  "sugerido": {
+   "nombre": "Proteina",
+   "ig_local": null,
+   "ciudad": null,
+   "zona": null,
+   "dir_pie": null,
+   "cocina": "Internacional",
+   "local": null,
    "precio": null,
    "precio_aprox": null,
    "nivel": "rec",
