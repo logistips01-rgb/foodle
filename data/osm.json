@@ -12155,5 +12155,82 @@
  },
  "teatro escondido|madrid": null,
  "verydebarrio|madrid": null,
- "bodegas valdepablo|zaragoza": null
+ "bodegas valdepablo|zaragoza": null,
+ "degustalover|valencia": null,
+ "calle argentina, 9, coslada|león": null,
+ "nabites|barcelona": null,
+ "carrer del carme, 33, barcelona|barcelona": {
+  "lat": 41.3820811,
+  "lng": 2.1700148,
+  "direccion": "Carrer del Carme 33, Barcelona"
+ },
+ "torronsvicens|barcelona": null,
+ "la pajarera rooftop|barcelona": null,
+ "quijano|santander": {
+  "lat": 43.4446066,
+  "lng": -3.8430336,
+  "direccion": "Santander"
+ },
+ "chivuos raval|barcelona": null,
+ "localización|barcelona": null,
+ "almo2bar|barcelona": {
+  "lat": 41.4056064,
+  "lng": 2.1621059,
+  "direccion": "Carrer de Bruniquer 59,61, Barcelona"
+ },
+ "es la plaza de kuixinglou|barcelona": null,
+ "si queréis verlo|barcelona": null,
+ "cabanyes entre valls|barcelona": null,
+ "carrer d’aribau, 36 (eixample)|barcelona": {
+  "lat": 41.3873253,
+  "lng": 2.161076,
+  "direccion": "Carrer d'Aribau 36, Barcelona"
+ },
+ "calicanto|valencia": null,
+ "av. del port, 224, camins al grau, 46023, valencia|valencia": {
+  "lat": 39.4624723,
+  "lng": -0.3424671,
+  "direccion": "Avenida del Puerto 220,222,224,226, Valencia"
+ },
+ "fornllatzer|valencia": null,
+ "reserva tu mesa en maestral.es|alicante": null,
+ "alfareria anon|vigo": null,
+ "relleu|alicante": null,
+ "goxopoke|bilbao": null,
+ "hamburguesería|valencia": {
+  "lat": 39.4524057,
+  "lng": -0.3456056,
+  "direccion": "Calle de Eduardo Primo Yúfera, Valencia"
+ },
+ "bodegas hispano suizas|barcelona": null,
+ "light 4 shadows|málaga": null,
+ "latabernadesanfernando|córdoba": null,
+ "korostondo|vitoria": null,
+ "henao kalea|bilbao": {
+  "lat": 43.2655862,
+  "lng": -2.9362774,
+  "direccion": "Calle Henao, Bilbao"
+ },
+ "gorostiza|barakaldo": null,
+ "carmelocayuelas|orihuela": null,
+ "optica mondo|orihuela": null,
+ "c. de cádiz, 7a, centro, madrid|madrid": {
+  "lat": 40.4158122,
+  "lng": -3.7027778,
+  "direccion": "Calle de Cádiz, Madrid"
+ },
+ "turronesramos|valencia": null,
+ "sibuya es|vigo": {
+  "lat": 42.2388248,
+  "lng": -8.7241667,
+  "direccion": "Praza de Compostela 1, Vigo"
+ },
+ "multiocio 95|gijón": null,
+ "taberna acuerdo fuencarral|madrid": {
+  "lat": 40.4314227,
+  "lng": -3.7040058,
+  "direccion": "Calle de Jerónimo de la Quintana 3, Madrid"
+ },
+ "información práctica para tu visita|vitoria": null,
+ "carniceria raza cartagena|cartagena": null
 }
