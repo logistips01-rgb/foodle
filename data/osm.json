@@ -12232,5 +12232,113 @@
   "direccion": "Calle de Jerónimo de la Quintana 3, Madrid"
  },
  "información práctica para tu visita|vitoria": null,
- "carniceria raza cartagena|cartagena": null
+ "carniceria raza cartagena|cartagena": null,
+ "mariap villargordo|zaragoza": null,
+ "la baja  c|madrid": null,
+ "muxía|a coruña": {
+  "lat": 43.0654819,
+  "lng": -9.177681,
+  "direccion": "Muxía"
+ },
+ "entrevolcanes gc|gran canaria": null,
+ "calle del almirante, 20, metro 🚇 colón|madrid": null,
+ "somlartesanna|terrassa": null,
+ "aguinaldo|zaragoza": null,
+ "eljardindepaula floristas|zaragoza": null,
+ "el olivar vivo|teruel": null,
+ "patipatu|zaragoza": {
+  "lat": 41.6464486,
+  "lng": -0.868951,
+  "direccion": "Calle Jorge Cocci 23, Zaragoza"
+ },
+ "granny bakery vlc|valencia": null,
+ "michelinguide|madrid": null,
+ "avda. de la constitución, 85, coslada|madrid": null,
+ "jacks library|madrid": null,
+ "zoku nikkei|madrid": null,
+ "sottosopra|madrid": {
+  "lat": 40.4233495,
+  "lng": -3.6863068,
+  "direccion": "Calle de Puigcerdá 8, Madrid"
+ },
+ "real casa de correos|madrid": {
+  "lat": 40.4163403,
+  "lng": -3.7034386,
+  "direccion": "Puerta del Sol 7, Madrid"
+ },
+ "calle londres, 25|madrid": {
+  "lat": 40.4490529,
+  "lng": -3.6691232,
+  "direccion": "Calle de Pradillo 54, Madrid"
+ },
+ "my pasta|madrid": null,
+ "laclarita taberna|a coruña": null,
+ "el banksy belga|madrid": null,
+ "amazonia açaí|móstoles": null,
+ "marumi ve|madrid": null,
+ "deli burger ccs|madrid": null,
+ "wow|madrid": {
+  "lat": 40.4276205,
+  "lng": -3.6870875,
+  "direccion": "Calle de Serrano 52, Madrid"
+ },
+ "compra online|madrid": null,
+ "carrer de montsió, 5, barcelona|barcelona": {
+  "lat": 41.3857807,
+  "lng": 2.173839,
+  "direccion": "Carrer de Montsió 5, Barcelona"
+ },
+ "restaurant anna|barcelona": {
+  "lat": 41.3842721,
+  "lng": 2.1542054,
+  "direccion": "Carrer d'Aragó 131, Barcelona"
+ },
+ "palau güell|barcelona": {
+  "lat": 41.3788246,
+  "lng": 2.1742345,
+  "direccion": "Carrer Nou de la Rambla, Barcelona"
+ },
+ "casa calvet|barcelona": {
+  "lat": 41.3907648,
+  "lng": 2.1731904,
+  "direccion": "Carrer de Casp, Barcelona"
+ },
+ "av. de pius xii, 1, campanar, 46009, valencia|valencia": {
+  "lat": 39.4793722,
+  "lng": -0.3913681,
+  "direccion": "Avenida de Pío XII, Valencia"
+ },
+ "forn  almenar fornalmenar|valencia": null,
+ "blanes|valencia": null,
+ "encontrar|valencia": null,
+ "suchard es|valencia": null,
+ "faro cabo de san antonio|jávea": {
+  "lat": 38.8031536,
+  "lng": 0.197264,
+  "direccion": "Carretera del Cabo de San Antonio, Jávea"
+ },
+ "aove olivegenesis|jaén": null,
+ "pabellón javier imbroda|málaga": null,
+ "yehwang wholesale|córdoba": null,
+ "orbaneja del castillo|burgos": null,
+ "felipe ii|sevilla": {
+  "lat": 37.3718397,
+  "lng": -5.9839407,
+  "direccion": "Calle Felipe II, Sevilla"
+ },
+ "lagranadinabrunch|bilbao": null,
+ "badhia studio|san sebastián": null,
+ "churreriarafaelbenidorm|benidorm": null,
+ "regalo|murcia": null,
+ "restaurante elrincon|torrevieja": null,
+ "virginiacantero es|orihuela": null,
+ "lizarran es|estella": null,
+ "carrer d’alloza, 49, castellón|castellón": {
+  "lat": 39.9879184,
+  "lng": -0.0386214,
+  "direccion": "Calle Alloza, Castellón de la Plana"
+ },
+ "un planazo bajo tierra en|castellón": null,
+ "hotelalicantegolf|alicante": null,
+ "prima salvaje|barcelona": null
 }
