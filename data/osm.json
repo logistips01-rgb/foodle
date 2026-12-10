@@ -12340,5 +12340,142 @@
  },
  "un planazo bajo tierra en|castellón": null,
  "hotelalicantegolf|alicante": null,
- "prima salvaje|barcelona": null
+ "prima salvaje|barcelona": null,
+ "a last|barcelona": null,
+ "tartas bastantemajas|vigo": null,
+ "baco enoteca|logroño": null,
+ "calle pirandello, 8 (teatinos)|málaga": {
+  "lat": 36.717273,
+  "lng": -4.4621695,
+  "direccion": "Calle Pirandello 8, Málaga"
+ },
+ "costco spain|málaga": null,
+ "álex de luna|córdoba": null,
+ "p.º la fuente, 3, santiago y zaraíche (murcia)|murcia": {
+  "lat": 38.0010713,
+  "lng": -1.129204,
+  "direccion": "Paseo de la Fuente, Murcia"
+ },
+ "el rinconcillo|sevilla": {
+  "lat": 37.3933406,
+  "lng": -5.9882942,
+  "direccion": "Calle Gerona 40, Sevilla"
+ },
+ "evoca producciones|murcia": null,
+ "𝐂𝐚𝐥𝐥𝐞 𝐂𝐨𝐧𝐝𝐞 𝐝𝐞 𝐎𝐟𝐚𝐥𝐢𝐚|almería": {
+  "lat": 36.8685739,
+  "lng": -2.3120282,
+  "direccion": "Almería"
+ },
+ "carretera de la roda, 9, 16710 tébar, cuenca|cuenca": null,
+ "oka|puerto de la cruz": null,
+ "plaza sonora|zaragoza": null,
+ "diegopena humor|zaragoza": null,
+ "centrocivico oliver|zaragoza": null,
+ "la oveja negra|barbastro": {
+  "lat": 42.0356678,
+  "lng": 0.1266026,
+  "direccion": "Calle Oncinellas 5, Barbastro"
+ },
+ "volta|zaragoza": null,
+ "mexicanas|zaragoza": null,
+ "camino del pilón, 80 (miralbueno)|zaragoza": {
+  "lat": 41.659224,
+  "lng": -0.936766,
+  "direccion": "Camino del Pilón 80, Zaragoza"
+ },
+ "plaza de san francisco, 11|zaragoza": {
+  "lat": 41.640603,
+  "lng": -0.8956369,
+  "direccion": "Plaza de San Francisco 11, Zaragoza"
+ },
+ "restaurante triana restaurantetriana|madrid": null,
+ "vinosiberian com|madrid": null,
+ "divino pastor|madrid": {
+  "lat": 40.4276387,
+  "lng": -3.7039648,
+  "direccion": "Calle del Divino Pastor, Madrid"
+ },
+ "28009 madrid|madrid": {
+  "lat": 40.4188271,
+  "lng": -3.6726892,
+  "direccion": "Madrid"
+ },
+ "calle pedro muguruza, 1, madrid|madrid": {
+  "lat": 40.4623236,
+  "lng": -3.6867873,
+  "direccion": "Calle de Pedro de Muguruza 1, Madrid"
+ },
+ "av. de felipe ii 16|madrid": {
+  "lat": 40.424623,
+  "lng": -3.6739591,
+  "direccion": "Avenida de Felipe II 16, Madrid"
+ },
+ "príncipe de vergara|madrid": {
+  "lat": 40.4226491,
+  "lng": -3.6803686,
+  "direccion": "Avenida de Menéndez Pelayo, Madrid"
+ },
+ "calle de cuchilleros, 1, madrid|madrid": {
+  "lat": 40.414123,
+  "lng": -3.7081216,
+  "direccion": "Calle de Cuchilleros, Madrid"
+ },
+ "bienmesabe|madrid": {
+  "lat": 40.4247576,
+  "lng": -3.6719297,
+  "direccion": "Calle de Goya 115, Madrid"
+ },
+ "c. de josé ortega y gasset, madrid 📍|madrid": {
+  "lat": 40.430593,
+  "lng": -3.6892558,
+  "direccion": "Calle de José Ortega y Gasset, Madrid"
+ },
+ "mandrake|madrid": {
+  "lat": 40.4121743,
+  "lng": -3.7103886,
+  "direccion": "Calle del Almendro 21, Madrid"
+ },
+ "c/ archiduque carlos 31, patraix, valencia|valencia": {
+  "lat": 39.4657181,
+  "lng": -0.393956,
+  "direccion": "Calle del Archiduque Carlos 31, Valencia"
+ },
+ "calle trafalgar, 34 bcn|barcelona": null,
+ "ctra, bp-1432, la garriga (barcelona)|barcelona": null,
+ "palacio de ocharan|castro urdiales": {
+  "lat": 43.3756798,
+  "lng": -3.2181541,
+  "direccion": "Ferrocarril minero Alén – Castro Urdiales, Castro-Urdiales"
+ },
+ "carrer dels agullers, 18, a una calle de via laietana, barcelona|barcelona": {
+  "lat": 41.3877527,
+  "lng": 2.1863151,
+  "direccion": "Pas de l'Institut Escola, Barcelona"
+ },
+ "mayan secret spa|barcelona": null,
+ "erre & urrechu|barcelona": null,
+ "eclipso es|barcelona": null,
+ "cariboo|benidorm": null,
+ "magicbox espana|alicante": null,
+ "grosso napoletano|valencia": {
+  "lat": 39.475558,
+  "lng": -0.3503417,
+  "direccion": "16, Valencia"
+ },
+ "46001 valencia) pizzanaturaa|valencia": {
+  "lat": 39.4712286,
+  "lng": -0.3781112,
+  "direccion": "Calle del Maestro Clavé 8, Valencia"
+ },
+ "bizak|madrid": null,
+ "superthings|madrid": null,
+ "c/ calabazas, 18, valencia.\\|valencia": {
+  "lat": 39.4728391,
+  "lng": -0.3779412,
+  "direccion": "Calle de las Calabazas, Valencia"
+ },
+ "thedavecastro|pamplona": null,
+ "marhabaa food|fuenlabrada": null,
+ "yafei 011|sevilla": null
 }

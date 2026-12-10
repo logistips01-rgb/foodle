@@ -2,37 +2,37 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1854
+  "n": 1872
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 940
- },
- {
-  "nombre": "Valencia",
-  "slug": "valencia",
-  "n": 850
+  "n": 953
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 846
+  "n": 859
+ },
+ {
+  "nombre": "Valencia",
+  "slug": "valencia",
+  "n": 856
  },
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 458
+  "n": 462
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 334
+  "n": 336
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 332
+  "n": 334
  },
  {
   "nombre": "Bilbao",
@@ -42,27 +42,27 @@
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 222
+  "n": 226
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 118
+  "n": 119
  },
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 116
+  "n": 117
  },
  {
   "nombre": "Granada",
   "slug": "granada",
-  "n": 115
+  "n": 116
  },
  {
   "nombre": "Pamplona",
   "slug": "pamplona",
-  "n": 114
+  "n": 115
  },
  {
   "nombre": "Vitoria",
@@ -77,7 +77,7 @@
  {
   "nombre": "Santander",
   "slug": "santander",
-  "n": 96
+  "n": 97
  },
  {
   "nombre": "San Sebastián",
@@ -112,7 +112,7 @@
  {
   "nombre": "Vigo",
   "slug": "vigo",
-  "n": 57
+  "n": 59
  },
  {
   "nombre": "Sabadell",
@@ -130,6 +130,11 @@
   "n": 54
  },
  {
+  "nombre": "Logroño",
+  "slug": "logrono",
+  "n": 53
+ },
+ {
   "nombre": "Oviedo",
   "slug": "oviedo",
   "n": 53
@@ -137,11 +142,6 @@
  {
   "nombre": "Girona",
   "slug": "girona",
-  "n": 52
- },
- {
-  "nombre": "Logroño",
-  "slug": "logrono",
   "n": 52
  },
  {
@@ -177,7 +177,7 @@
  {
   "nombre": "Marbella",
   "slug": "marbella",
-  "n": 38
+  "n": 39
  },
  {
   "nombre": "Salamanca",
@@ -185,14 +185,14 @@
   "n": 37
  },
  {
-  "nombre": "Leganés",
-  "slug": "leganes",
+  "nombre": "León",
+  "slug": "leon",
   "n": 36
  },
  {
-  "nombre": "León",
-  "slug": "leon",
-  "n": 35
+  "nombre": "Leganés",
+  "slug": "leganes",
+  "n": 36
  },
  {
   "nombre": "Mallorca",
@@ -225,6 +225,11 @@
   "n": 31
  },
  {
+  "nombre": "Alcalá de Henares",
+  "slug": "alcala-de-henares",
+  "n": 30
+ },
+ {
   "nombre": "Teruel",
   "slug": "teruel",
   "n": 29
@@ -235,9 +240,9 @@
   "n": 29
  },
  {
-  "nombre": "Alcalá de Henares",
-  "slug": "alcala-de-henares",
-  "n": 29
+  "nombre": "Almería",
+  "slug": "almeria",
+  "n": 28
  },
  {
   "nombre": "Orihuela",
@@ -250,19 +255,14 @@
   "n": 28
  },
  {
+  "nombre": "Huelva",
+  "slug": "huelva",
+  "n": 27
+ },
+ {
   "nombre": "Barakaldo",
   "slug": "barakaldo",
   "n": 27
- },
- {
-  "nombre": "Almería",
-  "slug": "almeria",
-  "n": 27
- },
- {
-  "nombre": "Huelva",
-  "slug": "huelva",
-  "n": 26
  },
  {
   "nombre": "Torrevieja",
@@ -285,19 +285,19 @@
   "n": 22
  },
  {
-  "nombre": "Toledo",
-  "slug": "toledo",
+  "nombre": "Talavera de la Reina",
+  "slug": "talavera-de-la-reina",
   "n": 21
  },
  {
   "nombre": "Fuenlabrada",
   "slug": "fuenlabrada",
-  "n": 20
+  "n": 21
  },
  {
-  "nombre": "Talavera de la Reina",
-  "slug": "talavera-de-la-reina",
-  "n": 20
+  "nombre": "Toledo",
+  "slug": "toledo",
+  "n": 21
  },
  {
   "nombre": "Jávea",
@@ -310,14 +310,14 @@
   "n": 19
  },
  {
-  "nombre": "Dénia",
-  "slug": "denia",
+  "nombre": "Getafe",
+  "slug": "getafe",
   "n": 18
  },
  {
-  "nombre": "Getafe",
-  "slug": "getafe",
-  "n": 17
+  "nombre": "Dénia",
+  "slug": "denia",
+  "n": 18
  },
  {
   "nombre": "Torrejón",
@@ -335,14 +335,14 @@
   "n": 16
  },
  {
-  "nombre": "Ávila",
-  "slug": "avila",
+  "nombre": "Segovia",
+  "slug": "segovia",
   "n": 15
  },
  {
-  "nombre": "Segovia",
-  "slug": "segovia",
-  "n": 14
+  "nombre": "Ávila",
+  "slug": "avila",
+  "n": 15
  },
  {
   "nombre": "Alcorcón",
@@ -363,6 +363,11 @@
   "nombre": "Hondarribia",
   "slug": "hondarribia",
   "n": 13
+ },
+ {
+  "nombre": "Cuenca",
+  "slug": "cuenca",
+  "n": 12
  },
  {
   "nombre": "Getxo",
@@ -412,11 +417,6 @@
  {
   "nombre": "Sanlúcar de Barrameda",
   "slug": "sanlucar-de-barrameda",
-  "n": 11
- },
- {
-  "nombre": "Cuenca",
-  "slug": "cuenca",
   "n": 11
  },
  {
