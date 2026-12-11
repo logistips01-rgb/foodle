@@ -12477,5 +12477,68 @@
  },
  "thedavecastro|pamplona": null,
  "marhabaa food|fuenlabrada": null,
- "yafei 011|sevilla": null
+ "yafei 011|sevilla": null,
+ "ávila bar|sevilla": null,
+ "calle jesús guridi, 3|vitoria": {
+  "lat": 42.843818,
+  "lng": -2.665202,
+  "direccion": "Calle Jesús Guridi 3, Vitoria"
+ },
+ "castillo de ocharán|castro urdiales": {
+  "lat": 43.3756798,
+  "lng": -3.2181541,
+  "direccion": "Ferrocarril minero Alén – Castro Urdiales, Castro-Urdiales"
+ },
+ "lerma|burgos": null,
+ "bodegamustiguillo|valencia": null,
+ "balnearioarnedillo hotelspa|valladolid": null,
+ "jardín botánico de barakaldo|barakaldo": null,
+ "itxasbide|bilbao": null,
+ "avinguda país valencià, 2-8, finestrat|valencia": {
+  "lat": 39.4715226,
+  "lng": -0.3798813,
+  "direccion": "Avenida del Oeste, Valencia"
+ },
+ "pizzeriaduetto|benidorm": null,
+ "farmaciafranco|orihuela": null,
+ "urbanfitness orihuela|orihuela": null,
+ "lizarran|alicante": {
+  "lat": 38.345152,
+  "lng": -0.4834815,
+  "direccion": "Calle Miguel Soler, Alicante"
+ },
+ "la olivera|castellón": null,
+ "recinto de la magdalena|avilés": null,
+ "keik cheesecake|valencia": null,
+ "41020 sevilla|sevilla": {
+  "lat": 37.3987457,
+  "lng": -5.9222037,
+  "direccion": "Sevilla"
+ },
+ "recinto ferial de la magdalena|avilés": null,
+ "thomas stork|málaga": null,
+ "alsabika|granada": null,
+ "plaza san francisco|cartagena": {
+  "lat": 37.6019848,
+  "lng": -0.9840289,
+  "direccion": "Plaza de San Francisco, Cartagena"
+ },
+ "maryfernandez5412|oviedo": null,
+ "goconut es|zaragoza": null,
+ "descubriendo la línea p|huesca": null,
+ "rihoas|zaragoza": null,
+ "lacachapera|madrid": null,
+ "muara|madrid": null,
+ "teatro lara|madrid": {
+  "lat": 40.4221381,
+  "lng": -3.704378,
+  "direccion": "Corredera Baja de San Pablo 15, Madrid"
+ },
+ "boccacoruna|a coruña": null,
+ "calle monegros 87, leganés|leganés": {
+  "lat": 40.3391274,
+  "lng": -3.7521071,
+  "direccion": "Calle Monegros, Leganés"
+ },
+ "natalis|barcelona": null
 }
