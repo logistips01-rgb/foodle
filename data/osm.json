@@ -12540,5 +12540,52 @@
   "lng": -3.7521071,
   "direccion": "Calle Monegros, Leganés"
  },
- "natalis|barcelona": null
+ "natalis|barcelona": null,
+ "carrer de la mercè, 28|barcelona": {
+  "lat": 41.3804049,
+  "lng": 2.1805946,
+  "direccion": "Carrer de la Mercè 28, Barcelona"
+ },
+ "churrería la modernista|barcelona": null,
+ "dolç nadal|badalona": null,
+ "tutustudio es|barcelona": null,
+ "si venís a la isla|barcelona": null,
+ "colmado carpanta|barcelona": {
+  "lat": 41.3948699,
+  "lng": 2.1268216,
+  "direccion": "Passeig de Sant Joan Bosco 51, Barcelona"
+ },
+ "parc del tramvia|barcelona": null,
+ "simfonica del valles|barcelona": null,
+ "lolaysusviajes|córdoba": null,
+ "avda primado reig, 111|valencia": {
+  "lat": 39.4916503,
+  "lng": -0.3733749,
+  "direccion": "Avenida Primado Reig, Valencia"
+ },
+ "punk valencia|valencia": null,
+ "new brisa beach|alicante": null,
+ "oppa cafelanzarote|lanzarote": null,
+ "fini golosinas|sevilla": null,
+ "ichi casa de sushi|córdoba": null,
+ "el1 kutxi|vitoria": null,
+ "clandestinotaproom|bilbao": null,
+ "restaurante tabularasa|alicante": null,
+ "donosti|san sebastián": {
+  "lat": 43.3057215,
+  "lng": -1.975012,
+  "direccion": "Avenida Felipe IV 13, San Sebastián"
+ },
+ "en orihuela|orihuela": {
+  "lat": 37.9133213,
+  "lng": -0.7352913,
+  "direccion": "Orihuela"
+ },
+ "el patio de los naranjos|oviedo": {
+  "lat": 43.3633862,
+  "lng": -5.8448676,
+  "direccion": "Calle Jovellanos 4, Oviedo"
+ },
+ "caviar|valencia": null,
+ "jin barcelona|barcelona": null
 }
