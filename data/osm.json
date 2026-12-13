@@ -12587,5 +12587,92 @@
   "direccion": "Calle Jovellanos 4, Oviedo"
  },
  "caviar|valencia": null,
- "jin barcelona|barcelona": null
+ "jin barcelona|barcelona": null,
+ "mada restaurantemadrid|madrid": null,
+ "loeches|madrid": null,
+ "av. de la constitución, talavera de la reina|talavera de la reina": {
+  "lat": 39.9661115,
+  "lng": -4.8095891,
+  "direccion": "Avenida de la Constitución, Talavera de la Reina"
+ },
+ "calatañazor|soria": null,
+ "chicharro|santa cruz de tenerife": null,
+ "mundo pastores|huesca": null,
+ "utm source|zaragoza": null,
+ "do somontano|huesca": null,
+ "c/ dátil, 29 (puerta bonita, carabanchel)|madrid": {
+  "lat": 40.3761118,
+  "lng": -3.7477824,
+  "direccion": "Calle del Dátil, Madrid"
+ },
+ "c/ josefa díaz, 4, mercado de numancia, vallecas)|madrid": {
+  "lat": 40.3931842,
+  "lng": -3.6574273,
+  "direccion": "Calle Pico de la Maliciosa, Madrid"
+ },
+ "palacio de cibeles|madrid": {
+  "lat": 40.4188454,
+  "lng": -3.691812,
+  "direccion": "Paseo del Prado, Madrid"
+ },
+ "08911 badalona, barcelona|badalona": {
+  "lat": 41.4529411,
+  "lng": 2.2529072,
+  "direccion": "Badalona"
+ },
+ "carrer de felip ii, 134, sant andreu, 08027 barcelona|barcelona": {
+  "lat": 41.4226937,
+  "lng": 2.1841651,
+  "direccion": "Carrer de Felip II 136-134, Barcelona"
+ },
+ "calle ortega y gasset 55|madrid": null,
+ "chuletacity|madrid": null,
+ "restaurante luis candelas|madrid": {
+  "lat": 40.4148583,
+  "lng": -3.7081461,
+  "direccion": "Calle de la Cava de San Miguel 1, Madrid"
+ },
+ "brunch and cake|madrid": null,
+ "los quesos de lamélie|madrid": null,
+ "calle conde de romanones, 2 (tirso de molina)|madrid": null,
+ "c/ de valverde, n-8, centro de madrid|madrid": {
+  "lat": 40.4219116,
+  "lng": -3.7018135,
+  "direccion": "Calle de Valverde, Madrid"
+ },
+ "cracovia|madrid": {
+  "lat": 40.4237761,
+  "lng": -3.6059698,
+  "direccion": "Calle de Cracovia, Madrid"
+ },
+ "calle puerto de navacerrada km 23, arroyomolinos|madrid": null,
+ "time out market|barcelona": {
+  "lat": 41.3749476,
+  "lng": 2.1819379,
+  "direccion": "Moll d'Espanya, Barcelona"
+ },
+ "marlona|barcelona": null,
+ "carrer d’aribau, 152 (barcelona)|barcelona": {
+  "lat": 41.3921609,
+  "lng": 2.154587,
+  "direccion": "Carrer d'Aribau 152, Barcelona"
+ },
+ "senda mitológica del monte tejas|torrelavega": null,
+ "ukulhas|barcelona": null,
+ "46392, siete aguas, valencia|valencia": null,
+ "dashbook es|sevilla": null,
+ "pepcoes|alicante": null,
+ "sheback shebackmarket|valencia": null,
+ "farmacia salomé|jávea": {
+  "lat": 38.7926545,
+  "lng": 0.1806832,
+  "direccion": "Avinguda de Lepanto, Jávea"
+ },
+ "alcazar reyes cristianos|córdoba": {
+  "lat": 37.8752333,
+  "lng": -4.7830566,
+  "direccion": "Paseo de Las Almunias, Córdoba"
+ },
+ "publiregalo|sevilla": null,
+ "only you hotel sevilla|sevilla": null
 }
