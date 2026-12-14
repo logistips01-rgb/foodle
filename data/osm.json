@@ -12674,5 +12674,100 @@
   "direccion": "Paseo de Las Almunias, Córdoba"
  },
  "publiregalo|sevilla": null,
- "only you hotel sevilla|sevilla": null
+ "only you hotel sevilla|sevilla": null,
+ "bodegassendragonzalez|altea": null,
+ "lafavadebenidorm|benidorm": null,
+ "qingtianramensushibuffet|murcia": null,
+ "c.c, nueva condomina, murcia|murcia": null,
+ "encontrarás a victoria en c|orihuela": null,
+ "fini golosinas|alicante": null,
+ "mora de rubielos|teruel": null,
+ "iglesia de san pedro|castellón": null,
+ "carrer d’enric granados, 1|barcelona": {
+  "lat": 41.3873839,
+  "lng": 2.1626828,
+  "direccion": "Carrer d'Enric Granados 1, Barcelona"
+ },
+ "hanazono eliana|valencia": null,
+ "tenaz|valencia": null,
+ "d culto|sevilla": {
+  "lat": 37.3844199,
+  "lng": -5.9789224,
+  "direccion": "Avenida de la Buhaira, Sevilla"
+ },
+ "madre|valencia": {
+  "lat": 39.4723163,
+  "lng": -0.3258544,
+  "direccion": "Calle Eugenia Viñes, Valencia"
+ },
+ "pistacilia|vitoria": null,
+ "sicus edv|tarragona": null,
+ "bocanariz winebar|sitges": null,
+ "gal labar|tarragona": null,
+ "iriska network|cádiz": null,
+ "c/ iturrama, 22, pamplona|pamplona": {
+  "lat": 42.8054238,
+  "lng": -1.6542724,
+  "direccion": "Calle Iturrama 22, Pamplona"
+ },
+ "chamberí madrid|madrid": {
+  "lat": 40.4425433,
+  "lng": -3.6996211,
+  "direccion": "Calle de Ríos Rosas 23, Madrid"
+ },
+ "calle san salvador 2, gijón|gijón": {
+  "lat": 43.5399604,
+  "lng": -5.6973696,
+  "direccion": "Calle San Salvador, Gijón"
+ },
+ "underwonder cafe|gijón": null,
+ "plaza de la constitución, ciudad real|ciudad real": {
+  "lat": 38.9885059,
+  "lng": -3.9280279,
+  "direccion": "Ciudad Real"
+ },
+ "atención|marbella": null,
+ "calle alameda, 2-29130 alhaurín de la torre (málaga)|málaga": null,
+ "finca la hípica|granada": null,
+ "lhardy|madrid": {
+  "lat": 40.4166082,
+  "lng": -3.7013775,
+  "direccion": "Carrera de San Jerónimo, Madrid"
+ },
+ "lucidum aqua|cartagena": null,
+ "lebardevins|valencia": null,
+ "timberland experience|tenerife": null,
+ "arte 806430102|badajoz": null,
+ "camposlan|oviedo": null,
+ "casto house|zaragoza": null,
+ "desafío 2027|zaragoza": {
+  "lat": 41.6413222,
+  "lng": -0.8697183,
+  "direccion": "Calle Privilegio de la Unión 52, Zaragoza"
+ },
+ "irisjordan ansils|huesca": null,
+ "alacón rupestre inclusivo|teruel": null,
+ "tachán restaurante|teruel": null,
+ "c/ san miguel 43, zaragoza|zaragoza": {
+  "lat": 41.720125,
+  "lng": -1.025539,
+  "direccion": "Calle San Miguel 43, Zaragoza"
+ },
+ "elkano1 gaztagune|zaragoza": null,
+ "c/ de fernández de la hoz, 70,|madrid": {
+  "lat": 40.4386931,
+  "lng": -3.6944126,
+  "direccion": "Calle de Fernández de la Hoz 70, Madrid"
+ },
+ "chispabistro|madrid": null,
+ "av. de felipe ii, 16, 28009 madrid (junto al movistar arena, zona goya)|madrid": null,
+ "plaza de colón, esquina serrano, madrid|madrid": null,
+ "ascremosas0|a coruña": null,
+ "tomaya streetfusion|barcelona": null,
+ "urbandecaycosmetics|madrid": null,
+ "c/ del barquillo, 8|madrid": {
+  "lat": 40.4201745,
+  "lng": -3.6955599,
+  "direccion": "Calle del Barquillo 8, Madrid"
+ }
 }
