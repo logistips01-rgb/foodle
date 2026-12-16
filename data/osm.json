@@ -12769,5 +12769,102 @@
   "lat": 40.4201745,
   "lng": -3.6955599,
   "direccion": "Calle del Barquillo 8, Madrid"
- }
+ },
+ "moni84vg|teruel": null,
+ "inmasantossuarez|barcelona": null,
+ "beirutina sevilla|sevilla": null,
+ "flotariumbarcelona|barcelona": null,
+ "elcorteingles|cornellà": null,
+ "catsharks ciencia|barcelona": null,
+ "atolón de ari norte|barcelona": null,
+ "puerto de ukulhas|barcelona": null,
+ "fismuler barcelona|barcelona": {
+  "lat": 41.3901336,
+  "lng": 2.1799602,
+  "direccion": "Carrer del Rec Comtal 17, Barcelona"
+ },
+ "tienda oliver|barcelona": null,
+ "carrer del mestre valls, 4, valencia|valencia": {
+  "lat": 39.4662496,
+  "lng": -0.341181,
+  "direccion": "Calle de Maestro Valls, Valencia"
+ },
+ "46960, aldaia, valencia|valencia": null,
+ "tkmaxxexperience com|valencia": null,
+ "anlan official ae|madrid": null,
+ "plaça de la porta de la mar, 4, valencia|valencia": {
+  "lat": 39.4715479,
+  "lng": -0.368432,
+  "direccion": "Plaza de la Puerta del Mar 4, Valencia"
+ },
+ "av virgen de fátima|córdoba": {
+  "lat": 37.8974021,
+  "lng": -4.7520423,
+  "direccion": "Avenida Virgen de Fátima, Córdoba"
+ },
+ "nrcfotos19|sevilla": null,
+ "casa limón|mairena del aljarafe": null,
+ "setalandia sevilla|sevilla": null,
+ "plaza del altozano, triana|sevilla": {
+  "lat": 37.3853972,
+  "lng": -6.0030717,
+  "direccion": "Plaza del Altozano, Sevilla"
+ },
+ "ellas|vitoria": null,
+ "explanada de ansio|barakaldo": null,
+ "www aretxondo com|valladolid": null,
+ "top100sommeliers es|bilbao": null,
+ "deusto|bilbao": {
+  "lat": 43.2730147,
+  "lng": -2.9559029,
+  "direccion": "Bilbao"
+ },
+ "arresebilbao1852|bilbao": null,
+ "lapiazzetta ristorante|murcia": null,
+ "mr cover|torrevieja": null,
+ "belmonteesteticaybienestar|orihuela": null,
+ "sorteo para residentes en españa|alicante": null,
+ "el faro restaurante|castellón": null,
+ "sidrería el ferroviario|oviedo": {
+  "lat": 43.3640404,
+  "lng": -5.8443688,
+  "direccion": "Calle Gascona 5, Oviedo"
+ },
+ "mesaabiertagastronomia|santander": null,
+ "mara creativa|vigo": null,
+ "huesca capital|huesca": null,
+ "sabores express|gijón": null,
+ "shawarmaautentica|granada": null,
+ "primera parada|fuengirola": null,
+ "ctra. de alicante, polígono peñamar, naves 6 y 7 (murcia)|murcia": null,
+ "don julio|murcia": null,
+ "en castrillo de los polvazares|madrid": null,
+ "embajadora|salamanca": null,
+ "necro-pir aínsa|huesca": null,
+ "dr margalejo|zaragoza": null,
+ "píkaro|zaragoza": {
+  "lat": 41.6534211,
+  "lng": -0.8827005,
+  "direccion": "Calle del Coso 11, Zaragoza"
+ },
+ "calle de argensola, 15, salesas, madrid|madrid": null,
+ "cc condeduque|salamanca": null,
+ "quintana|madrid": {
+  "lat": 40.4356576,
+  "lng": -3.6471022,
+  "direccion": "Madrid"
+ },
+ "davanti ristorante|madrid": {
+  "lat": 40.4220975,
+  "lng": -3.6968794,
+  "direccion": "Calle de Augusto Figueroa 41, Madrid"
+ },
+ "madrid y por madrid|madrid": {
+  "lat": 40.4385436,
+  "lng": -3.6756387,
+  "direccion": "Barcelona - Madrid (por Medinaceli), Madrid"
+ },
+ "germinal es|madrid": null,
+ "winterlandxmaspark|barcelona": null,
+ "menswear|barcelona": null
 }
