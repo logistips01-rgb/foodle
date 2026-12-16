@@ -2,17 +2,17 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1933
+  "n": 1938
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 990
+  "n": 993
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 879
+  "n": 882
  },
  {
   "nombre": "Valencia",
@@ -27,7 +27,7 @@
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 351
+  "n": 352
  },
  {
   "nombre": "Alicante",
@@ -67,12 +67,12 @@
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 107
+  "n": 108
  },
  {
   "nombre": "Castellón",
   "slug": "castellon",
-  "n": 105
+  "n": 106
  },
  {
   "nombre": "San Sebastián",
@@ -97,7 +97,7 @@
  {
   "nombre": "A Coruña",
   "slug": "a-coruna",
-  "n": 81
+  "n": 82
  },
  {
   "nombre": "Santiago de Compostela",
@@ -177,7 +177,7 @@
  {
   "nombre": "Salamanca",
   "slug": "salamanca",
-  "n": 40
+  "n": 41
  },
  {
   "nombre": "Marbella",

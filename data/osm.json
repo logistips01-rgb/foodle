@@ -12866,5 +12866,40 @@
  },
  "germinal es|madrid": null,
  "winterlandxmaspark|barcelona": null,
- "menswear|barcelona": null
+ "menswear|barcelona": null,
+ "silviasedavi|valencia": null,
+ "c. de alfonso i, 14, casco antiguo|zaragoza": {
+  "lat": 41.6538778,
+  "lng": -0.881204,
+  "direccion": "Calle de Alfonso I 14, Zaragoza"
+ },
+ "espacio expo|zaragoza": null,
+ "zenith sushi pozuelo|pozuelo": null,
+ "skina|madrid": null,
+ "c/ ortega y gasset, 55 (barrio de salamanca)|salamanca": null,
+ "centro comercial sant boi, 08830 barcelona|barcelona": {
+  "lat": 41.3935319,
+  "lng": 2.1726426,
+  "direccion": "Carrer de Girona 49, Barcelona"
+ },
+ "ppang.es|a coruña": null,
+ "marianotorreh|madrid": null,
+ "calle velázquez, 61|madrid": {
+  "lat": 40.4293119,
+  "lng": -3.6841158,
+  "direccion": "Calle de Velázquez 61, Madrid"
+ },
+ "westfield la maquinista|barcelona": {
+  "lat": 41.4411437,
+  "lng": 2.1978355,
+  "direccion": "Passeig de Potosí 2, Barcelona"
+ },
+ "carrer de verdi, 75, gràcia, barcelona|barcelona": {
+  "lat": 41.4049892,
+  "lng": 2.1555603,
+  "direccion": "Carrer de Verdi 75, Barcelona"
+ },
+ "los naranjos restaurante & grill|lanzarote": null,
+ "sora vitoria|vitoria": null,
+ "barrio del castillo|castellón": null
 }
