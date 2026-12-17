@@ -12901,5 +12901,87 @@
  },
  "los naranjos restaurante & grill|lanzarote": null,
  "sora vitoria|vitoria": null,
- "barrio del castillo|castellón": null
+ "barrio del castillo|castellón": null,
+ "bendito nopal|vigo": null,
+ "self portrait studio mome|gijón": null,
+ "calle de tetuán 30, cerca de sol, madrid|madrid": null,
+ "autoreply jp|málaga": null,
+ "𝐂𝐚𝐥𝐥𝐞 𝐝𝐞𝐥 𝐏𝐞𝐳|madrid": {
+  "lat": 40.416782,
+  "lng": -3.703507,
+  "direccion": "Madrid"
+ },
+ "operación navidad|león": null,
+ "librán|león": null,
+ "smilepass cl|santiago de compostela": null,
+ "goconut es|madrid": null,
+ "calle azoque, zaragoza|zaragoza": {
+  "lat": 41.65144,
+  "lng": -0.8843921,
+  "direccion": "Calle Azoque, Zaragoza"
+ },
+ "cruce de las calles mayor|zaragoza": null,
+ "restaurant suhring|león": null,
+ "c/ reina mercedes, 5, estrecho|madrid": {
+  "lat": 40.4407144,
+  "lng": -3.6255449,
+  "direccion": "Calle de Miguel Yuste, Madrid"
+ },
+ "gustar|colmenar viejo": null,
+ "f1 arcade madrid|madrid": null,
+ "edu egunon|madrid": null,
+ "calle maría de molina, 6 (madrid)|madrid": {
+  "lat": 40.4379101,
+  "lng": -3.6889044,
+  "direccion": "Calle de María de Molina, Madrid"
+ },
+ "simón boccanegra|madrid": null,
+ "mercado central|salamanca": {
+  "lat": 40.9646295,
+  "lng": -5.6631028,
+  "direccion": "Plaza del Mercado, Salamanca"
+ },
+ "ronda universitat, 35, barcelona|barcelona": {
+  "lat": 41.3871956,
+  "lng": 2.1675833,
+  "direccion": "Ronda de la Universitat 35, Barcelona"
+ },
+ "fachada del nacimiento|barcelona": null,
+ "el cor de la ciutat|barcelona": null,
+ "plaça de l’odissea, maremagnum|barcelona": {
+  "lat": 41.4101105,
+  "lng": 2.2204167,
+  "direccion": "Barcelona"
+ },
+ "ojo de shenzhen|barcelona": null,
+ "dji flagship store|barcelona": null,
+ "si venís a chongqing|barcelona": null,
+ "se llama huaqiangbei|barcelona": null,
+ "plaça de l’odissea, justo frente al centro comercial maremagnum|barcelona": null,
+ "c/ de masquefa, 40, benimaclet, 46020, valencia|valencia": {
+  "lat": 39.4892862,
+  "lng": -0.3588263,
+  "direccion": "Calle Masquefa 40, Valencia"
+ },
+ "plaza del barón de cortés , paradas exteriores 2 y 3, valencia|valencia": {
+  "lat": 39.4620398,
+  "lng": -0.3713926,
+  "direccion": "Plaza del Barón de Cortes 30, Valencia"
+ },
+ "restaurante pirineos restaurantepirineos|valencia": null,
+ "bruto|alicante": null,
+ "flamingueo|valencia": null,
+ "c/ teresa de calcuta, 22|córdoba": {
+  "lat": 37.8946895,
+  "lng": -4.798644,
+  "direccion": "Calle Teresa de Calcuta 22, Córdoba"
+ },
+ "jamonessierramorena|córdoba": null,
+ "tobera|burgos": null,
+ "kuku studio|mairena del aljarafe": null,
+ "villegas 3d|sevilla": {
+  "lat": 37.4114134,
+  "lng": -5.9731796,
+  "direccion": "Sevilla"
+ }
 }
