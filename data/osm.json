@@ -12983,5 +12983,84 @@
   "lat": 37.4114134,
   "lng": -5.9731796,
   "direccion": "Sevilla"
- }
+ },
+ "www arimune es|valladolid": null,
+ "galoria|bilbao": null,
+ "residence bilbao|bilbao": {
+  "lat": 43.2660877,
+  "lng": -2.9324195,
+  "direccion": "Calle Barraincua, Bilbao"
+ },
+ "bayonne|santander": null,
+ "calle esperanto 14, benidorm|benidorm": {
+  "lat": 38.539579,
+  "lng": -0.1231885,
+  "direccion": "Calle del Esperanto 14, Benidorm"
+ },
+ "asia bar kitchen|alicante": null,
+ "gohangastro|alicante": null,
+ "calle san pascual, 16 bajo, orihuela|orihuela": {
+  "lat": 38.0841599,
+  "lng": -0.9458578,
+  "direccion": "Calle San Pascual, Orihuela"
+ },
+ "el friki de las galaxias|orihuela": null,
+ "calle lópez pozas, 9, orihuela|orihuela": {
+  "lat": 38.0853488,
+  "lng": -0.9481725,
+  "direccion": "Calle López Pozas 9, Orihuela"
+ },
+ "si estás en benidorm|benidorm": null,
+ "roberts park|castellón": null,
+ "complejo rural turimaestrat|castellón": null,
+ "av. de portugal, 27, centro, 33207 gijón, asturias|gijón": {
+  "lat": 43.5396181,
+  "lng": -5.6672131,
+  "direccion": "Avenida de Portugal, Gijón"
+ },
+ "somosraro|valencia": null,
+ "elcorteingles|valencia": null,
+ "passeig de sant joan bosco, 51, sarrià-sant gervasi, 08017 barcelona|barcelona": {
+  "lat": 41.3948893,
+  "lng": 2.1267792,
+  "direccion": "Passeig de Sant Joan Bosco 51, Barcelona"
+ },
+ "el dieciocho|santiago de compostela": {
+  "lat": 42.883605,
+  "lng": -8.5282624,
+  "direccion": "Rúa de Lisboa, Santiago de Compostela"
+ },
+ "covicar eventos|ciudad real": null,
+ "plaza de españa, 9, loc 2, 29780 nerja, málaga|nerja": null,
+ "igers burgos|burgos": null,
+ "sushisom zamora|zamora": null,
+ "air horizont|zaragoza": null,
+ "c/ león xiii 2-4, zaragoza|zaragoza": null,
+ "ribsoriginal|zaragoza": null,
+ "my pasta my art|madrid": null,
+ "paseo de recoletos|madrid": {
+  "lat": 40.4237276,
+  "lng": -3.6899043,
+  "direccion": "Paseo de Recoletos 20-22, Madrid"
+ },
+ "paseo del prado, 10 (y también en c/ arenal, mayor y gran vía)|madrid": null,
+ "c/ barquillo, 42 (chueca, madrid)|madrid": {
+  "lat": 40.4240157,
+  "lng": -3.6954851,
+  "direccion": "Calle del Barquillo 42, Madrid"
+ },
+ "plaça de catalunya, 5, 3.ª planta, barcelona|barcelona": null,
+ "casa seat cupra|barcelona": null,
+ "plaza españa|barcelona": {
+  "lat": 41.3754056,
+  "lng": 2.1487302,
+  "direccion": "Carrer de Tarragona, Barcelona"
+ },
+ "westfieldglories|barcelona": null,
+ "plaza catalunya 16|barcelona": {
+  "lat": 41.3868744,
+  "lng": 2.1700762,
+  "direccion": "Barcelona"
+ },
+ "4 46901 torrent (valencia)|valencia": null
 }
