@@ -13062,5 +13062,62 @@
   "lng": 2.1700762,
   "direccion": "Barcelona"
  },
- "4 46901 torrent (valencia)|valencia": null
+ "4 46901 torrent (valencia)|valencia": null,
+ "locales adheridos|valencia": null,
+ "zetabeer|valencia": null,
+ "carrer del dr, vicente pallarés 4, 46021|valencia": null,
+ "patatas lazaro|madrid": null,
+ "morancho|sevilla": null,
+ "asador restaurante motabarri|santoña": null,
+ "museo de los pasos|bilbao": null,
+ "megapark barakaldo|barakaldo": null,
+ "fernández del campo|bilbao": {
+  "lat": 43.2585234,
+  "lng": -2.9337944,
+  "direccion": "Calle Fernández del Campo, Bilbao"
+ },
+ "amargo|getxo": null,
+ "plaza nueva, 8, orihuela, artesanos desde 1922|orihuela": {
+  "lat": 38.0845638,
+  "lng": -0.9469328,
+  "direccion": "Plaza Nueva 8, Orihuela"
+ },
+ "cabritillodelmaestrazgo|castellón": null,
+ "datos de la ruta|huesca": null,
+ "calle de la telefónica 6, fuenlabrada, madrid. fuenlabrada_informacion|fuenlabrada": null,
+ "adopciones en málaga|málaga": null,
+ "mijas pueblo|málaga": null,
+ "batzoki de deusto|bilbao": null,
+ "bistrot simonne|calatayud": null,
+ "el secreto de la garnacha|zaragoza": null,
+ "azaft trenazul|zaragoza": null,
+ "mundo pastores|zaragoza": null,
+ "c/ de ayala, 87, salamanca, 28006 madrid|madrid": {
+  "lat": 40.4272805,
+  "lng": -3.6734855,
+  "direccion": "Calle de Ayala 87, Madrid"
+ },
+ "c. de eugenio caxes, 12, usera, madrid|madrid": {
+  "lat": 40.3918551,
+  "lng": -3.7028412,
+  "direccion": "Calle de Eugenio Caxes 12, Madrid"
+ },
+ "av. de europa 26b, planta 2|pozuelo": null,
+ "km 0|madrid": {
+  "lat": 40.416782,
+  "lng": -3.703507,
+  "direccion": "Madrid"
+ },
+ "ast sto dp|barcelona": null,
+ "peñíscola|peñíscola": {
+  "lat": 40.3935831,
+  "lng": 0.3773546,
+  "direccion": "Carretera de la Estación, Peñíscola"
+ },
+ "viladecans|barcelona": null,
+ "carrer del consell de cent, 149, eixample, barcelona|barcelona": {
+  "lat": 41.3825831,
+  "lng": 2.1539139,
+  "direccion": "Carrer del Consell de Cent 149, Barcelona"
+ }
 }

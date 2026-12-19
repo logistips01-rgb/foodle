@@ -2,47 +2,47 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1964
+  "n": 1973
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1016
+  "n": 1019
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 899
+  "n": 904
  },
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 887
+  "n": 890
  },
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 470
+  "n": 474
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 356
+  "n": 358
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 354
+  "n": 356
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 327
+  "n": 330
  },
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 235
+  "n": 237
  },
  {
   "nombre": "Córdoba",
@@ -57,7 +57,7 @@
  {
   "nombre": "Granada",
   "slug": "granada",
-  "n": 120
+  "n": 121
  },
  {
   "nombre": "Pamplona",
@@ -65,14 +65,14 @@
   "n": 116
  },
  {
-  "nombre": "Castellón",
-  "slug": "castellon",
-  "n": 108
- },
- {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 108
+  "n": 109
+ },
+ {
+  "nombre": "Castellón",
+  "slug": "castellon",
+  "n": 109
  },
  {
   "nombre": "Santander",
@@ -110,14 +110,14 @@
   "n": 69
  },
  {
-  "nombre": "Vigo",
-  "slug": "vigo",
+  "nombre": "Huesca",
+  "slug": "huesca",
   "n": 61
  },
  {
-  "nombre": "Huesca",
-  "slug": "huesca",
-  "n": 60
+  "nombre": "Vigo",
+  "slug": "vigo",
+  "n": 61
  },
  {
   "nombre": "Oviedo",
@@ -195,14 +195,14 @@
   "n": 38
  },
  {
-  "nombre": "Leganés",
-  "slug": "leganes",
+  "nombre": "Orihuela",
+  "slug": "orihuela",
   "n": 37
  },
  {
-  "nombre": "Orihuela",
-  "slug": "orihuela",
-  "n": 36
+  "nombre": "Leganés",
+  "slug": "leganes",
+  "n": 37
  },
  {
   "nombre": "Cartagena",
@@ -247,12 +247,12 @@
  {
   "nombre": "Jerez",
   "slug": "jerez",
-  "n": 30
+  "n": 31
  },
  {
   "nombre": "Barakaldo",
   "slug": "barakaldo",
-  "n": 29
+  "n": 30
  },
  {
   "nombre": "Almería",
@@ -282,7 +282,7 @@
  {
   "nombre": "Fuenlabrada",
   "slug": "fuenlabrada",
-  "n": 22
+  "n": 23
  },
  {
   "nombre": "Talavera de la Reina",
@@ -350,6 +350,11 @@
   "n": 14
  },
  {
+  "nombre": "Getxo",
+  "slug": "getxo",
+  "n": 13
+ },
+ {
   "nombre": "San Sebastián de los Reyes",
   "slug": "san-sebastian-de-los-reyes",
   "n": 13
@@ -390,13 +395,13 @@
   "n": 13
  },
  {
-  "nombre": "Cuenca",
-  "slug": "cuenca",
+  "nombre": "Zamora",
+  "slug": "zamora",
   "n": 12
  },
  {
-  "nombre": "Getxo",
-  "slug": "getxo",
+  "nombre": "Cuenca",
+  "slug": "cuenca",
   "n": 12
  },
  {
@@ -412,11 +417,6 @@
  {
   "nombre": "Torremolinos",
   "slug": "torremolinos",
-  "n": 11
- },
- {
-  "nombre": "Zamora",
-  "slug": "zamora",
   "n": 11
  },
  {
