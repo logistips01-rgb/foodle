@@ -13119,5 +13119,66 @@
   "lat": 41.3825831,
   "lng": 2.1539139,
   "direccion": "Carrer del Consell de Cent 149, Barcelona"
- }
+ },
+ "autoreply hakoteca|málaga": null,
+ "bless on ice|barcelona": null,
+ "carrer de balmes, 139|barcelona": {
+  "lat": 41.3936816,
+  "lng": 2.1566621,
+  "direccion": "Carrer de Balmes 139, Barcelona"
+ },
+ "c/ de guillem de castro, 57, extramurs, 46008, valencia|valencia": {
+  "lat": 39.4712582,
+  "lng": -0.3838178,
+  "direccion": "Calle de Guillem de Castro, Valencia"
+ },
+ "avda gran vía marquès del turís, 44|valencia": null,
+ "gva ivam|valencia": null,
+ "ivam|valencia": {
+  "lat": 39.4796141,
+  "lng": -0.3828694,
+  "direccion": "Calle de Guillem de Castro 118, Valencia"
+ },
+ "el escondite de martina|alicante": null,
+ "chamberí|madrid": {
+  "lat": 40.4389621,
+  "lng": -3.705302,
+  "direccion": "Madrid"
+ },
+ "corredera de san marcos|jaén": null,
+ "bodega contador|bilbao": null,
+ "subterra|orihuela": null,
+ "brunchit|alicante": null,
+ "regalo|león": null,
+ "41500 alcalá de guadaíra, sevilla)|alcalá de guadaíra": {
+  "lat": 37.3429765,
+  "lng": -5.8403226,
+  "direccion": "Alcalá de Guadaíra"
+ },
+ "no cocino más|málaga": null,
+ "venta el abasto|murcia": null,
+ "santiaguiño do monte|santiago de compostela": null,
+ "masamami pan|tenerife": null,
+ "randstad es|zaragoza": {
+  "lat": 41.6519616,
+  "lng": -0.8816662,
+  "direccion": "Plaza de España, Zaragoza"
+ },
+ "ribs|zaragoza": {
+  "lat": 41.651113,
+  "lng": -0.8807708,
+  "direccion": "Calle de San Miguel 7, Zaragoza"
+ },
+ "estación de zaragoza delicias|zaragoza": {
+  "lat": 41.6514751,
+  "lng": -0.8945832,
+  "direccion": "Calle de Manuel Escoriaza y Fabro, Zaragoza"
+ },
+ "mantisbcn|barcelona": null,
+ "carrer de la diputació, 221, eixample, 08011 barcelona|barcelona": {
+  "lat": 41.3870706,
+  "lng": 2.1624391,
+  "direccion": "Carrer de la Diputació 221, Barcelona"
+ },
+ "zokarra|madrid": null
 }
