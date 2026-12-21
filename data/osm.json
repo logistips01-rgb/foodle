@@ -13180,5 +13180,68 @@
   "lng": 2.1624391,
   "direccion": "Carrer de la Diputació 221, Barcelona"
  },
- "zokarra|madrid": null
+ "zokarra|madrid": null,
+ "framingcuriosity|madrid": null,
+ "mantequilla|madrid": null,
+ "calle de la palma 31, malasaña|madrid": {
+  "lat": 40.426297,
+  "lng": -3.7040507,
+  "direccion": "Calle de la Palma 31, Madrid"
+ },
+ "08036 barcelona|barcelona": {
+  "lat": 41.3898681,
+  "lng": 2.1525469,
+  "direccion": "Barcelona"
+ },
+ "calle de velázquez, 11 (barrio de salamanca, madrid)|madrid": {
+  "lat": 40.4124453,
+  "lng": -3.6961583,
+  "direccion": "Calle de Moratín, Madrid"
+ },
+ "restaurante sagar  c|madrid": {
+  "lat": 40.4358615,
+  "lng": -3.6723777,
+  "direccion": "Calle de Alonso de Heredia 22, Madrid"
+ },
+ "keyur varia|barcelona": null,
+ "av. del carrilet, 183, l’hospitalet de llobregat|l'hospitalet": {
+  "lat": 41.3651684,
+  "lng": 2.1315511,
+  "direccion": "Avinguda del Carrilet, l'Hospitalet de Llobregat"
+ },
+ "via laietana, 36, 08003 barcelona|barcelona": {
+  "lat": 41.3857683,
+  "lng": 2.1766998,
+  "direccion": "Via Laietana 36, Barcelona"
+ },
+ "senyor vermut|barcelona": {
+  "lat": 41.3859021,
+  "lng": 2.1494307,
+  "direccion": "Carrer de Provença, Barcelona"
+ },
+ "46183, l’eliana, valencia|valencia": null,
+ "oralb es|valencia": null,
+ "arrope|valladolid": null,
+ "c/ de blanes, 1, ciutat vella, 46001 valència|valencia": {
+  "lat": 39.4732123,
+  "lng": -0.3783267,
+  "direccion": "Calle Blanes 1, Valencia"
+ },
+ "lafartavlc|valencia": null,
+ "moda emperatriz|córdoba": null,
+ "dots original|sevilla": null,
+ "calle feria 79, sevilla|sevilla": {
+  "lat": 37.4031037,
+  "lng": -5.9917988,
+  "direccion": "Calle Feria, Sevilla"
+ },
+ "virtuario bilbao|bilbao": null,
+ "parque comercial megapark, barakaldo (bizkaia)|barakaldo": null,
+ "belenes del mundo|bilbao": null,
+ "culinaria|bilbao": null,
+ "victor sanchego jamon|bilbao": null,
+ "elsardinero home|santander": null,
+ "pirineosaragoneses|san sebastián": null,
+ "holapizzza|benidorm": null,
+ "cantapetestapasbar|alicante": null
 }

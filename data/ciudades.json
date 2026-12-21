@@ -2,12 +2,12 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1978
+  "n": 1988
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1024
+  "n": 1030
  },
  {
   "nombre": "Zaragoza",
@@ -17,7 +17,7 @@
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 895
+  "n": 900
  },
  {
   "nombre": "Málaga",
@@ -27,17 +27,17 @@
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 361
+  "n": 362
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 357
+  "n": 359
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 331
+  "n": 336
  },
  {
   "nombre": "Murcia",
@@ -47,12 +47,12 @@
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 126
+  "n": 128
  },
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 123
+  "n": 124
  },
  {
   "nombre": "Granada",
@@ -67,7 +67,7 @@
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 109
+  "n": 110
  },
  {
   "nombre": "Castellón",
@@ -77,12 +77,12 @@
  {
   "nombre": "Santander",
   "slug": "santander",
-  "n": 100
+  "n": 101
  },
  {
   "nombre": "San Sebastián",
   "slug": "san-sebastian",
-  "n": 99
+  "n": 101
  },
  {
   "nombre": "Gran Canaria",
@@ -157,12 +157,17 @@
  {
   "nombre": "Valladolid",
   "slug": "valladolid",
-  "n": 50
+  "n": 51
  },
  {
   "nombre": "Tarragona",
   "slug": "tarragona",
   "n": 48
+ },
+ {
+  "nombre": "Elche",
+  "slug": "elche",
+  "n": 43
  },
  {
   "nombre": "Salamanca",
@@ -172,11 +177,6 @@
  {
   "nombre": "Guadalajara",
   "slug": "guadalajara",
-  "n": 42
- },
- {
-  "nombre": "Elche",
-  "slug": "elche",
   "n": 42
  },
  {
@@ -222,7 +222,7 @@
  {
   "nombre": "Teruel",
   "slug": "teruel",
-  "n": 33
+  "n": 34
  },
  {
   "nombre": "Alcalá de Henares",
@@ -245,14 +245,14 @@
   "n": 32
  },
  {
-  "nombre": "Jerez",
-  "slug": "jerez",
+  "nombre": "Barakaldo",
+  "slug": "barakaldo",
   "n": 31
  },
  {
-  "nombre": "Barakaldo",
-  "slug": "barakaldo",
-  "n": 30
+  "nombre": "Jerez",
+  "slug": "jerez",
+  "n": 31
  },
  {
   "nombre": "Almería",
@@ -350,6 +350,11 @@
   "n": 14
  },
  {
+  "nombre": "L'Hospitalet",
+  "slug": "l-hospitalet",
+  "n": 13
+ },
+ {
   "nombre": "Getxo",
   "slug": "getxo",
   "n": 13
@@ -407,11 +412,6 @@
  {
   "nombre": "Sant Cugat",
   "slug": "sant-cugat",
-  "n": 12
- },
- {
-  "nombre": "L'Hospitalet",
-  "slug": "l-hospitalet",
   "n": 12
  },
  {
