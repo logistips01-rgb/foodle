@@ -13243,5 +13243,111 @@
  "elsardinero home|santander": null,
  "pirineosaragoneses|san sebastián": null,
  "holapizzza|benidorm": null,
- "cantapetestapasbar|alicante": null
+ "cantapetestapasbar|alicante": null,
+ "calle del doctor cortezo, 8, 28012 madrid|madrid": {
+  "lat": 40.4132111,
+  "lng": -3.703869,
+  "direccion": "Calle del Doctor Cortezo 8, Madrid"
+ },
+ "gastroconde|valencia": null,
+ "41010 sevilla)|sevilla": {
+  "lat": 37.3802735,
+  "lng": -6.004461,
+  "direccion": "Sevilla"
+ },
+ "juanlu lu|jerez": null,
+ "el santuari|barcelona": null,
+ "raimó|castelldefels": null,
+ "bonifaz|santander": {
+  "lat": 43.4639622,
+  "lng": -3.7983849,
+  "direccion": "Calle de Bonifaz 5, Santander"
+ },
+ "calle evaristo valle, 4, gijón|gijón": {
+  "lat": 43.5377383,
+  "lng": -5.6522396,
+  "direccion": "Calle Evaristo Valle, Gijón"
+ },
+ "tefal es|málaga": null,
+ "extra|córdoba": null,
+ "fabricadeembutidos|sevilla": null,
+ "el rincon del gallego|murcia": {
+  "lat": 37.9849768,
+  "lng": -1.1243833,
+  "direccion": "Calle Periodista Nicolás Ortega Pagán, Murcia"
+ },
+ "𝐂𝐡𝐦𝐢𝐞𝐥𝐧𝐚 𝟐𝟔|madrid": {
+  "lat": 40.3965408,
+  "lng": -3.5483177,
+  "direccion": "Calle del Alcalde Andrés Madrid Dávila 26, Madrid"
+ },
+ "acigasuv|valencia": null,
+ "casa asa cl|santiago de compostela": null,
+ "calle zabaleta 1, madrid (también en glovo y uber eats como dirty roll)|madrid": null,
+ "vinica gin|zaragoza": null,
+ "camin postreria|zaragoza": null,
+ "enjoy|pamplona": null,
+ "patu de pa|zaragoza": null,
+ "kung fu noodles|zaragoza": null,
+ "c.c, puerto venecia, zaragoza|zaragoza": {
+  "lat": 41.6063808,
+  "lng": -0.8915206,
+  "direccion": "Calle Fernando Martínez Marqués, Zaragoza"
+ },
+ "gaman|madrid": null,
+ "cines aragonia|zaragoza": {
+  "lat": 41.6395259,
+  "lng": -0.9089543,
+  "direccion": "Avenida Juan Pablo II 41, Zaragoza"
+ },
+ "zaragozaguia com|zaragoza": null,
+ "calle prudencio, 25, zaragoza|zaragoza": {
+  "lat": 41.6559225,
+  "lng": -0.8798823,
+  "direccion": "Calle de Prudencio 25, Zaragoza"
+ },
+ "locavorenxt|madrid": null,
+ "dolce vita|madrid": null,
+ "plaza de las cortes, 7|madrid": {
+  "lat": 40.4154544,
+  "lng": -3.6958024,
+  "direccion": "7, Madrid"
+ },
+ "centro comercial zielo, avenida de europa 26b, local 69-70, planta 2, pozuelo de alarcón|pozuelo": null,
+ "quieras|ceuta": null,
+ "teatro marquina|madrid": {
+  "lat": 40.4220928,
+  "lng": -3.6937221,
+  "direccion": "Calle de Prim, Madrid"
+ },
+ "aurabrunch sdc|santiago de compostela": null,
+ "calle de alonso del barco 11, embajadores|madrid": {
+  "lat": 40.4040925,
+  "lng": -3.7009208,
+  "direccion": "Calle de Sebastián Elcano, Madrid"
+ },
+ "dónde conseguirlas|madrid": null,
+ "secturismoctg|cartagena": null,
+ "toledo|toledo": {
+  "lat": 39.8558913,
+  "lng": -4.024265,
+  "direccion": "Toledo"
+ },
+ "la casa blanca pastisseria|castelldefels": null,
+ "plaça catalunya 5, 3ª planta|barcelona": {
+  "lat": 41.4138219,
+  "lng": 2.1692003,
+  "direccion": "Carrer de los Castillejos 414-418, Barcelona"
+ },
+ "cánovas|valencia": null,
+ "c/ vicente marco miranda, 6, quatre carreres, 46026, valencia|valencia": null,
+ "kranch kranch.es|valencia": null,
+ "sanssoucis esp|alicante": null,
+ "como|valencia": null,
+ "homeborn creations|jávea": null,
+ "aura vlc|valencia": {
+  "lat": 39.4792359,
+  "lng": -0.3774216,
+  "direccion": "Calle Moret 4, Valencia"
+ }
 }

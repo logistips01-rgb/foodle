@@ -2,37 +2,37 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 1988
+  "n": 2002
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1030
+  "n": 1037
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 908
+  "n": 922
  },
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 900
+  "n": 912
  },
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 475
+  "n": 479
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 362
+  "n": 363
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 359
+  "n": 361
  },
  {
   "nombre": "Bilbao",
@@ -42,12 +42,12 @@
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 238
+  "n": 240
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 128
+  "n": 129
  },
  {
   "nombre": "Benidorm",
@@ -57,17 +57,17 @@
  {
   "nombre": "Granada",
   "slug": "granada",
-  "n": 121
+  "n": 122
  },
  {
   "nombre": "Pamplona",
   "slug": "pamplona",
-  "n": 116
+  "n": 117
  },
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 110
+  "n": 111
  },
  {
   "nombre": "Castellón",
@@ -77,7 +77,7 @@
  {
   "nombre": "Santander",
   "slug": "santander",
-  "n": 101
+  "n": 103
  },
  {
   "nombre": "San Sebastián",
@@ -102,12 +102,12 @@
  {
   "nombre": "Santiago de Compostela",
   "slug": "santiago-de-compostela",
-  "n": 78
+  "n": 80
  },
  {
   "nombre": "Gijón",
   "slug": "gijon",
-  "n": 69
+  "n": 70
  },
  {
   "nombre": "Huesca",
@@ -135,14 +135,19 @@
   "n": 56
  },
  {
+  "nombre": "Logroño",
+  "slug": "logrono",
+  "n": 55
+ },
+ {
   "nombre": "Terrassa",
   "slug": "terrassa",
   "n": 54
  },
  {
-  "nombre": "Logroño",
-  "slug": "logrono",
-  "n": 53
+  "nombre": "Valladolid",
+  "slug": "valladolid",
+  "n": 52
  },
  {
   "nombre": "Girona",
@@ -152,11 +157,6 @@
  {
   "nombre": "Tenerife",
   "slug": "tenerife",
-  "n": 51
- },
- {
-  "nombre": "Valladolid",
-  "slug": "valladolid",
   "n": 51
  },
  {
@@ -207,7 +207,7 @@
  {
   "nombre": "Cartagena",
   "slug": "cartagena",
-  "n": 36
+  "n": 37
  },
  {
   "nombre": "Cáceres",
@@ -230,6 +230,11 @@
   "n": 33
  },
  {
+  "nombre": "Jerez",
+  "slug": "jerez",
+  "n": 32
+ },
+ {
   "nombre": "Ourense",
   "slug": "ourense",
   "n": 32
@@ -250,24 +255,19 @@
   "n": 31
  },
  {
-  "nombre": "Jerez",
-  "slug": "jerez",
-  "n": 31
- },
- {
   "nombre": "Almería",
   "slug": "almeria",
   "n": 28
  },
  {
-  "nombre": "Huelva",
-  "slug": "huelva",
+  "nombre": "Ciudad Real",
+  "slug": "ciudad-real",
   "n": 27
  },
  {
-  "nombre": "Ciudad Real",
-  "slug": "ciudad-real",
-  "n": 26
+  "nombre": "Huelva",
+  "slug": "huelva",
+  "n": 27
  },
  {
   "nombre": "Torrevieja",
@@ -285,6 +285,11 @@
   "n": 23
  },
  {
+  "nombre": "Toledo",
+  "slug": "toledo",
+  "n": 22
+ },
+ {
   "nombre": "Talavera de la Reina",
   "slug": "talavera-de-la-reina",
   "n": 22
@@ -295,19 +300,14 @@
   "n": 22
  },
  {
+  "nombre": "Jávea",
+  "slug": "javea",
+  "n": 21
+ },
+ {
   "nombre": "Santa Cruz de Tenerife",
   "slug": "santa-cruz-de-tenerife",
   "n": 21
- },
- {
-  "nombre": "Toledo",
-  "slug": "toledo",
-  "n": 21
- },
- {
-  "nombre": "Jávea",
-  "slug": "javea",
-  "n": 20
  },
  {
   "nombre": "Torrejón",
@@ -348,6 +348,11 @@
   "nombre": "Hondarribia",
   "slug": "hondarribia",
   "n": 14
+ },
+ {
+  "nombre": "Zamora",
+  "slug": "zamora",
+  "n": 13
  },
  {
   "nombre": "L'Hospitalet",
@@ -398,11 +403,6 @@
   "nombre": "Las Palmas de Gran Canaria",
   "slug": "las-palmas-de-gran-canaria",
   "n": 13
- },
- {
-  "nombre": "Zamora",
-  "slug": "zamora",
-  "n": 12
  },
  {
   "nombre": "Cuenca",
