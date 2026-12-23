@@ -13349,5 +13349,94 @@
   "lat": 39.4792359,
   "lng": -0.3774216,
   "direccion": "Calle Moret 4, Valencia"
- }
+ },
+ "pasteleria artesanal lina|alcalá de guadaíra": null,
+ "recogida|tomares": null,
+ "deliciacai es|córdoba": null,
+ "restaurante ikaro|logroño": {
+  "lat": 42.4643112,
+  "lng": -2.4485126,
+  "direccion": "Avenida Portugal 3, Logroño"
+ },
+ "grinch vasco|bilbao": null,
+ "bar lupardika|bilbao": null,
+ "eat jenkins|madrid": null,
+ "alicante y costa blanca|alicante": null,
+ "avda. de españa, nº 24, orihuela|orihuela": {
+  "lat": 37.9210043,
+  "lng": -0.7282212,
+  "direccion": "Avenida de España, Orihuela"
+ },
+ "calle rufino gea martínez, 7, orihuela|orihuela": {
+  "lat": 38.0853977,
+  "lng": -0.9439997,
+  "direccion": "Calle Rufino Gea Martínez, Orihuela"
+ },
+ "ibi|alicante": null,
+ "calle del maestre ripollés, 10, castelló de la plana|castellón": null,
+ "companiafantastica mini|barcelona": null,
+ "clementoni es|girona": null,
+ "restalfonsomira|alicante": null,
+ "araia|vitoria": {
+  "lat": 42.8235651,
+  "lng": -2.6754249,
+  "direccion": "Calle Araya, Vitoria"
+ },
+ "sidrería tierra astur gascona|oviedo": {
+  "lat": 43.3639087,
+  "lng": -5.8441777,
+  "direccion": "Calle Gascona 1, Oviedo"
+ },
+ "centro comercial vialia, vigo|vigo": {
+  "lat": 42.234908,
+  "lng": -8.7120542,
+  "direccion": "Vía de acceso peonil á estación de autobuses 1, Vigo"
+ },
+ "calle de hermosilla, 84, madrid|madrid": {
+  "lat": 40.4258957,
+  "lng": -3.6764636,
+  "direccion": "Calle de Hermosilla 84, Madrid"
+ },
+ "mercado de nuevos ministerios|madrid": null,
+ "el mancheguito|ciudad real": null,
+ "centro de ocio zigzag|murcia": null,
+ "avenida villamayor 89, bajo, 37007|salamanca": null,
+ "avenida complutense s/n, ciudad universitaria, madrid|madrid": {
+  "lat": 40.4410339,
+  "lng": -3.7266442,
+  "direccion": "Avenida Complutense, Madrid"
+ },
+ "un espacio precioso|nerja": null,
+ "forn carne|terrassa": {
+  "lat": 41.5635695,
+  "lng": 2.0195925,
+  "direccion": "Avinguda de Jacquard 40, Terrassa"
+ },
+ "ryanair es|zaragoza": {
+  "lat": 41.6634814,
+  "lng": -1.0079455,
+  "direccion": "Camino de Bárboles, Zaragoza"
+ },
+ "borja insa|zaragoza": null,
+ "calle del valle de zuriza, 15, zaragoza (arrabal)|zaragoza": {
+  "lat": 41.6617677,
+  "lng": -0.8735307,
+  "direccion": "Calle del Valle de Zuriza 15, Zaragoza"
+ },
+ "calle de vallehermoso, 36, mercado de vallehermoso, puestos 24-25, 28015 madrid|madrid": null,
+ "farina pasta bar|madrid": null,
+ "openbyte|madrid": null,
+ "calle finisterre 28|madrid": {
+  "lat": 40.4786721,
+  "lng": -3.7014498,
+  "direccion": "Calle de Finisterre 28, Madrid"
+ },
+ "santocielobakery|madrid": null,
+ "pastelería salinas|alcalá de henares": null,
+ "calle narciso serra 15, madrid|madrid": {
+  "lat": 40.405508,
+  "lng": -3.6786445,
+  "direccion": "Calle de Narciso Serra 15, Madrid"
+ },
+ "candlelight|barcelona": null
 }

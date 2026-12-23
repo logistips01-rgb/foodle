@@ -2,17 +2,17 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 2002
+  "n": 2019
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1037
+  "n": 1039
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 922
+  "n": 929
  },
  {
   "nombre": "Valencia",
@@ -22,32 +22,32 @@
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 479
+  "n": 480
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 363
+  "n": 369
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 361
+  "n": 366
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 336
+  "n": 338
  },
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 240
+  "n": 241
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 129
+  "n": 131
  },
  {
   "nombre": "Benidorm",
@@ -67,12 +67,12 @@
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 111
+  "n": 112
  },
  {
   "nombre": "Castellón",
   "slug": "castellon",
-  "n": 109
+  "n": 110
  },
  {
   "nombre": "Santander",
@@ -82,7 +82,7 @@
  {
   "nombre": "San Sebastián",
   "slug": "san-sebastian",
-  "n": 101
+  "n": 102
  },
  {
   "nombre": "Gran Canaria",
@@ -110,19 +110,19 @@
   "n": 70
  },
  {
+  "nombre": "Vigo",
+  "slug": "vigo",
+  "n": 62
+ },
+ {
   "nombre": "Huesca",
   "slug": "huesca",
   "n": 61
  },
  {
-  "nombre": "Vigo",
-  "slug": "vigo",
-  "n": 61
- },
- {
   "nombre": "Oviedo",
   "slug": "oviedo",
-  "n": 59
+  "n": 60
  },
  {
   "nombre": "Sabadell",
@@ -130,19 +130,29 @@
   "n": 57
  },
  {
+  "nombre": "Logroño",
+  "slug": "logrono",
+  "n": 56
+ },
+ {
   "nombre": "Ibiza",
   "slug": "ibiza",
   "n": 56
  },
  {
-  "nombre": "Logroño",
-  "slug": "logrono",
+  "nombre": "Terrassa",
+  "slug": "terrassa",
   "n": 55
  },
  {
-  "nombre": "Terrassa",
-  "slug": "terrassa",
-  "n": 54
+  "nombre": "Girona",
+  "slug": "girona",
+  "n": 53
+ },
+ {
+  "nombre": "Tenerife",
+  "slug": "tenerife",
+  "n": 52
  },
  {
   "nombre": "Valladolid",
@@ -150,19 +160,19 @@
   "n": 52
  },
  {
-  "nombre": "Girona",
-  "slug": "girona",
-  "n": 52
- },
- {
-  "nombre": "Tenerife",
-  "slug": "tenerife",
-  "n": 51
- },
- {
   "nombre": "Tarragona",
   "slug": "tarragona",
   "n": 48
+ },
+ {
+  "nombre": "Salamanca",
+  "slug": "salamanca",
+  "n": 43
+ },
+ {
+  "nombre": "Marbella",
+  "slug": "marbella",
+  "n": 43
  },
  {
   "nombre": "Elche",
@@ -170,29 +180,19 @@
   "n": 43
  },
  {
-  "nombre": "Salamanca",
-  "slug": "salamanca",
-  "n": 42
- },
- {
   "nombre": "Guadalajara",
   "slug": "guadalajara",
   "n": 42
  },
  {
-  "nombre": "Marbella",
-  "slug": "marbella",
+  "nombre": "Orihuela",
+  "slug": "orihuela",
   "n": 41
  },
  {
   "nombre": "León",
   "slug": "leon",
   "n": 40
- },
- {
-  "nombre": "Orihuela",
-  "slug": "orihuela",
-  "n": 39
  },
  {
   "nombre": "Leganés",
@@ -220,14 +220,19 @@
   "n": 35
  },
  {
+  "nombre": "Alcalá de Henares",
+  "slug": "alcala-de-henares",
+  "n": 34
+ },
+ {
   "nombre": "Teruel",
   "slug": "teruel",
   "n": 34
  },
  {
-  "nombre": "Alcalá de Henares",
-  "slug": "alcala-de-henares",
-  "n": 33
+  "nombre": "Barakaldo",
+  "slug": "barakaldo",
+  "n": 32
  },
  {
   "nombre": "Jerez",
@@ -250,19 +255,14 @@
   "n": 32
  },
  {
-  "nombre": "Barakaldo",
-  "slug": "barakaldo",
-  "n": 31
+  "nombre": "Ciudad Real",
+  "slug": "ciudad-real",
+  "n": 28
  },
  {
   "nombre": "Almería",
   "slug": "almeria",
   "n": 28
- },
- {
-  "nombre": "Ciudad Real",
-  "slug": "ciudad-real",
-  "n": 27
  },
  {
   "nombre": "Huelva",
@@ -310,13 +310,13 @@
   "n": 21
  },
  {
-  "nombre": "Torrejón",
-  "slug": "torrejon",
-  "n": 18
- },
- {
   "nombre": "Pontevedra",
   "slug": "pontevedra",
+  "n": 19
+ },
+ {
+  "nombre": "Torrejón",
+  "slug": "torrejon",
   "n": 18
  },
  {
@@ -345,9 +345,19 @@
   "n": 15
  },
  {
+  "nombre": "San Sebastián de los Reyes",
+  "slug": "san-sebastian-de-los-reyes",
+  "n": 14
+ },
+ {
   "nombre": "Hondarribia",
   "slug": "hondarribia",
   "n": 14
+ },
+ {
+  "nombre": "Cuenca",
+  "slug": "cuenca",
+  "n": 13
  },
  {
   "nombre": "Zamora",
@@ -362,11 +372,6 @@
  {
   "nombre": "Getxo",
   "slug": "getxo",
-  "n": 13
- },
- {
-  "nombre": "San Sebastián de los Reyes",
-  "slug": "san-sebastian-de-los-reyes",
   "n": 13
  },
  {
@@ -403,11 +408,6 @@
   "nombre": "Las Palmas de Gran Canaria",
   "slug": "las-palmas-de-gran-canaria",
   "n": 13
- },
- {
-  "nombre": "Cuenca",
-  "slug": "cuenca",
-  "n": 12
  },
  {
   "nombre": "Sant Cugat",
