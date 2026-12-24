@@ -2,42 +2,42 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 2019
+  "n": 2023
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1039
+  "n": 1045
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 929
+  "n": 930
  },
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 912
+  "n": 924
  },
  {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 480
+  "n": 482
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 369
+  "n": 372
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 366
+  "n": 368
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 338
+  "n": 341
  },
  {
   "nombre": "Murcia",
@@ -47,12 +47,12 @@
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 131
+  "n": 132
  },
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 124
+  "n": 127
  },
  {
   "nombre": "Granada",
@@ -72,7 +72,7 @@
  {
   "nombre": "Castellón",
   "slug": "castellon",
-  "n": 110
+  "n": 112
  },
  {
   "nombre": "Santander",
@@ -107,7 +107,7 @@
  {
   "nombre": "Gijón",
   "slug": "gijon",
-  "n": 70
+  "n": 71
  },
  {
   "nombre": "Vigo",
@@ -162,7 +162,7 @@
  {
   "nombre": "Tarragona",
   "slug": "tarragona",
-  "n": 48
+  "n": 49
  },
  {
   "nombre": "Salamanca",
@@ -180,14 +180,14 @@
   "n": 43
  },
  {
-  "nombre": "Guadalajara",
-  "slug": "guadalajara",
+  "nombre": "Orihuela",
+  "slug": "orihuela",
   "n": 42
  },
  {
-  "nombre": "Orihuela",
-  "slug": "orihuela",
-  "n": 41
+  "nombre": "Guadalajara",
+  "slug": "guadalajara",
+  "n": 42
  },
  {
   "nombre": "León",
@@ -272,12 +272,22 @@
  {
   "nombre": "Torrevieja",
   "slug": "torrevieja",
-  "n": 25
+  "n": 26
  },
  {
   "nombre": "Fuengirola",
   "slug": "fuengirola",
   "n": 24
+ },
+ {
+  "nombre": "Talavera de la Reina",
+  "slug": "talavera-de-la-reina",
+  "n": 23
+ },
+ {
+  "nombre": "Jávea",
+  "slug": "javea",
+  "n": 23
  },
  {
   "nombre": "Fuenlabrada",
@@ -290,19 +300,9 @@
   "n": 22
  },
  {
-  "nombre": "Talavera de la Reina",
-  "slug": "talavera-de-la-reina",
-  "n": 22
- },
- {
   "nombre": "Albacete",
   "slug": "albacete",
   "n": 22
- },
- {
-  "nombre": "Jávea",
-  "slug": "javea",
-  "n": 21
  },
  {
   "nombre": "Santa Cruz de Tenerife",
@@ -438,6 +438,11 @@
   "nombre": "Costa Adeje",
   "slug": "costa-adeje",
   "n": 11
+ },
+ {
+  "nombre": "Castelldefels",
+  "slug": "castelldefels",
+  "n": 10
  },
  {
   "nombre": "La Manga",

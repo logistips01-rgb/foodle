@@ -13438,5 +13438,68 @@
   "lng": -3.6786445,
   "direccion": "Calle de Narciso Serra 15, Madrid"
  },
- "candlelight|barcelona": null
+ "candlelight|barcelona": null,
+ "espronceda|madrid": {
+  "lat": 40.4396586,
+  "lng": -3.6985767,
+  "direccion": "Calle Bretón de los Herreros, Madrid"
+ },
+ "carrer del rosselló, 172, eixample, barcelona|barcelona": {
+  "lat": 41.3920602,
+  "lng": 2.155874,
+  "direccion": "Carrer del Rosselló 172, Barcelona"
+ },
+ "out of china|barcelona": {
+  "lat": 41.3905618,
+  "lng": 2.1566877,
+  "direccion": "Carrer d'Aribau 112, Barcelona"
+ },
+ "bar terra|barcelona": {
+  "lat": 41.3752847,
+  "lng": 2.1478518,
+  "direccion": "Carrer de la Creu Coberta, Barcelona"
+ },
+ "plaça d’urquinaona 3 (metro l1, l3 y l4)|barcelona": {
+  "lat": 41.3892982,
+  "lng": 2.1726876,
+  "direccion": "Plaça d'Urquinaona, Barcelona"
+ },
+ "kinépolis en heron city|valencia": null,
+ "c/ rabisancho, 2b, 46910, alfafar, valencia|valencia": null,
+ "46006, valencia)|valencia": {
+  "lat": 39.4607619,
+  "lng": -0.3737427,
+  "direccion": "Valencia"
+ },
+ "avda cortes valencianas, 58|valencia": null,
+ "funtastik funtastikbistro|valencia": null,
+ "lupitaguayo es|alicante": null,
+ "currentbody es|valencia": null,
+ "japaneseheadspavalencia|valencia": null,
+ "creativetoysplay es|madrid": null,
+ "amancaes vlc|valencia": {
+  "lat": 39.467107,
+  "lng": -0.3657545,
+  "direccion": "Calle del Conde de Altea 39, Valencia"
+ },
+ "santa patrona|sevilla": null,
+ "virtual zone bilbao|bilbao": null,
+ "grintxu|bilbao": null,
+ "lakremheladerias|benidorm": null,
+ "pizzeriapopular es|benidorm": null,
+ "sushi boss  calle díaz moreu|alicante": null,
+ "munashi|alicante": null,
+ "elimartinez studio|orihuela": null,
+ "urban bistrot|castellón": {
+  "lat": 39.9840944,
+  "lng": -0.0348089,
+  "direccion": "Plaza del Juez Borrull 5, Castellón de la Plana"
+ },
+ "cocoroom|zaragoza": null,
+ "malaga|málaga": {
+  "lat": 36.7647913,
+  "lng": -4.4422005,
+  "direccion": "Málaga"
+ },
+ "puestuveras es|talavera de la reina": null
 }
