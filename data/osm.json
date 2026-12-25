@@ -13501,5 +13501,41 @@
   "lng": -4.4422005,
   "direccion": "Málaga"
  },
- "puestuveras es|talavera de la reina": null
+ "puestuveras es|talavera de la reina": null,
+ "mei scarlet cos|gran canaria": null,
+ "lafamiglia|zaragoza": null,
+ "camino de las torres 27, zaragoza|zaragoza": {
+  "lat": 41.645317,
+  "lng": -0.8761532,
+  "direccion": "Camino de las Torres 27, Zaragoza"
+ },
+ "tenéis la|zaragoza": null,
+ "calle miguel servet, 105, zaragoza|zaragoza": {
+  "lat": 41.6405567,
+  "lng": -0.8666192,
+  "direccion": "Calle Miguel Servet 105, Zaragoza"
+ },
+ "elpase ve|madrid": null,
+ "glorieta de bilbao, 3, madrid|madrid": {
+  "lat": 40.4293758,
+  "lng": -3.7021837,
+  "direccion": "Glorieta de Bilbao 3, Madrid"
+ },
+ "calle espoz y mina 22, salamanca|salamanca": {
+  "lat": 40.9658699,
+  "lng": -5.66537,
+  "direccion": "Calle Espoz y Mina 22,24, Salamanca"
+ },
+ "nadal|barcelona": {
+  "lat": 41.3848083,
+  "lng": 2.1809805,
+  "direccion": "Carrer de Montcada, Barcelona"
+ },
+ "carrer de blai, 44, poble-sec, barcelona|barcelona": {
+  "lat": 41.3741721,
+  "lng": 2.1633815,
+  "direccion": "Carrer de Blai 44, Barcelona"
+ },
+ "rubies spain|valencia": null,
+ "calle del doctor sumsi, 30, ruzafa, valencia|valencia": null
 }

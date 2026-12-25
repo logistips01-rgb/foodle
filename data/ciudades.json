@@ -2,22 +2,22 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 2023
+  "n": 2031
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1045
+  "n": 1048
  },
  {
   "nombre": "Zaragoza",
   "slug": "zaragoza",
-  "n": 930
+  "n": 938
  },
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 924
+  "n": 928
  },
  {
   "nombre": "Málaga",
@@ -167,7 +167,7 @@
  {
   "nombre": "Salamanca",
   "slug": "salamanca",
-  "n": 43
+  "n": 44
  },
  {
   "nombre": "Marbella",
@@ -345,6 +345,11 @@
   "n": 15
  },
  {
+  "nombre": "Zamora",
+  "slug": "zamora",
+  "n": 14
+ },
+ {
   "nombre": "San Sebastián de los Reyes",
   "slug": "san-sebastian-de-los-reyes",
   "n": 14
@@ -357,11 +362,6 @@
  {
   "nombre": "Cuenca",
   "slug": "cuenca",
-  "n": 13
- },
- {
-  "nombre": "Zamora",
-  "slug": "zamora",
   "n": 13
  },
  {
