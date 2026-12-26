@@ -13537,5 +13537,40 @@
   "direccion": "Carrer de Blai 44, Barcelona"
  },
  "rubies spain|valencia": null,
- "calle del doctor sumsi, 30, ruzafa, valencia|valencia": null
+ "calle del doctor sumsi, 30, ruzafa, valencia|valencia": null,
+ "mery enelmundodelasmaravillas|castellón": null,
+ "nieves delgado fotografa|sevilla": null,
+ "c/ manuel cuéllar ramos, 4 (noroeste)|córdoba": {
+  "lat": 37.8922053,
+  "lng": -4.7841504,
+  "direccion": "Calle Manuel Cuéllar Ramos, Córdoba"
+ },
+ "alutiz vinos enoturismo|valladolid": null,
+ "restaurante el barco|alicante": null,
+ "orihuela cf|orihuela": null,
+ "bodegasluzon|vigo": null,
+ "calle maestro millán picazo 12, 11204 algeciras, cádiz|algeciras": {
+  "lat": 36.1434585,
+  "lng": -5.4523348,
+  "direccion": "Calle Maestro Millán Picazo, Algeciras"
+ },
+ "el corte inglés de callao|madrid": {
+  "lat": 40.4195965,
+  "lng": -3.7051128,
+  "direccion": "2, Madrid"
+ },
+ "pecax3 bocadillería|guadalajara": null,
+ "m btenerife|tenerife": null,
+ "restaurante botín|madrid": {
+  "lat": 40.4141745,
+  "lng": -3.707981,
+  "direccion": "Calle de Cuchilleros 17, Madrid"
+ },
+ "caleido|madrid": {
+  "lat": 40.4768983,
+  "lng": -3.6887596,
+  "direccion": "Paseo de la Castellana 259, Madrid"
+ },
+ "lorealistar|madrid": null,
+ "av. de felipe ii, 16, madrid (frente a la plaza del movistar arena)|madrid": null
 }
