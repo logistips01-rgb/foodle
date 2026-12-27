@@ -13572,5 +13572,41 @@
   "direccion": "Paseo de la Castellana 259, Madrid"
  },
  "lorealistar|madrid": null,
- "av. de felipe ii, 16, madrid (frente a la plaza del movistar arena)|madrid": null
+ "av. de felipe ii, 16, madrid (frente a la plaza del movistar arena)|madrid": null,
+ "passeig de gràcia, 24 bis, barcelona|barcelona": {
+  "lat": 41.3905227,
+  "lng": 2.1682552,
+  "direccion": "Passeig de Gràcia (lateral Besòs) 24 Bis, Barcelona"
+ },
+ "casa balcells|barcelona": null,
+ "mejores zonas para verlo|barcelona": null,
+ "centro comercial westfield la maquinista, barcelona|barcelona": {
+  "lat": 41.4411437,
+  "lng": 2.1978355,
+  "direccion": "Passeig de Potosí 2, Barcelona"
+ },
+ "caminar|barcelona": null,
+ "passeig de gràcia, 78, 4º 2ª, barcelona|barcelona": null,
+ "c/ l’horta, 11, centro comercial, 46910, sedaví, valencia|valencia": null,
+ "puedes encontrarlos en dos ubicaciones|bilbao": null,
+ "the healthy burger|córdoba": null,
+ "kafe antzokia|bilbao": {
+  "lat": 43.2637683,
+  "lng": -2.9278076,
+  "direccion": "Calle San Vicente 2, Bilbao"
+ },
+ "maribelsimonn|almería": null,
+ "lumbre agency|málaga": null,
+ "savage lounge 1|murcia": null,
+ "cañón del río lobos|soria": null,
+ "espacio movistar|madrid": null,
+ "lera|zamora": null,
+ "mercat italia|terrassa": null,
+ "taberna el fosko|huesca": null,
+ "bar santos|córdoba": {
+  "lat": 37.8799749,
+  "lng": -4.779239,
+  "direccion": "Calle del Magistrado González Francés, Córdoba"
+ },
+ "patio central de conde duque|madrid": null
 }
