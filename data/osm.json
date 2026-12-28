@@ -13608,5 +13608,89 @@
   "lng": -4.779239,
   "direccion": "Calle del Magistrado González Francés, Córdoba"
  },
- "patio central de conde duque|madrid": null
+ "patio central de conde duque|madrid": null,
+ "matarraña|teruel": {
+  "lat": 40.8853959,
+  "lng": 0.103914,
+  "direccion": "Teruel"
+ },
+ "cardenal segura|burgos": {
+  "lat": 42.342023,
+  "lng": -3.7033757,
+  "direccion": "Calle Cardenal Segura, Burgos"
+ },
+ "calle colmenares, 13, chueca, madrid|madrid": {
+  "lat": 40.4210346,
+  "lng": -3.6967935,
+  "direccion": "Calle de Colmenares 13, Madrid"
+ },
+ "santateresagourmet com|madrid": null,
+ "carrer de casanova, 262|barcelona": {
+  "lat": 41.3940771,
+  "lng": 2.1475104,
+  "direccion": "Carrer de Casanova 262, Barcelona"
+ },
+ "c/ de la barcelonina, 5|valencia": {
+  "lat": 39.4713076,
+  "lng": -0.3760921,
+  "direccion": "Calle de la Barcelonina, Valencia"
+ },
+ "calle de la ruda, 2, madrid|madrid": {
+  "lat": 40.4103806,
+  "lng": -3.7076199,
+  "direccion": "Calle de la Ruda 2, Madrid"
+ },
+ "polonia|madrid": {
+  "lat": 40.4712392,
+  "lng": -3.7314465,
+  "direccion": "Calle Guisando 23bis, Madrid"
+ },
+ "espectáculo de fin de año|barcelona": null,
+ "08029 barcelona|barcelona": {
+  "lat": 41.3864621,
+  "lng": 2.1457106,
+  "direccion": "Barcelona"
+ },
+ "fira de barcelona|barcelona": null,
+ "aj gava|barcelona": null,
+ "teatro rambleta|valencia": {
+  "lat": 39.4471408,
+  "lng": -0.3927787,
+  "direccion": "Plaça de Lorena Palau, Valencia"
+ },
+ "c/ de vicent sancho tello, 7, el pla del real, 46021, valencia|valencia": {
+  "lat": 39.4697108,
+  "lng": -0.3567733,
+  "direccion": "Calle de Vicente Sancho Tello, Valencia"
+ },
+ "av. de les corts valencianes, 7, 46183, l’eliana, valencia|valencia": null,
+ "av. de burjassot, 54, la saïdia, 46009, valencia|valencia": {
+  "lat": 39.4852601,
+  "lng": -0.3852742,
+  "direccion": "Avenida de Burjasot 54, Valencia"
+ },
+ "c/ de dalt, 3|valencia": null,
+ "mano de santo|sevilla": {
+  "lat": 37.3975121,
+  "lng": -5.9935353,
+  "direccion": "Alameda de Hércules 90, Sevilla"
+ },
+ "msushi barakaldo|barakaldo": null,
+ "puntos clave de visión|getxo": null,
+ "pasteleriasuiza bilbao|bilbao": null,
+ "balcó de finestrat|benidorm": null,
+ "parque 30 de julio, pilar de la horadada|alicante": null,
+ "la focacceria brunos|benidorm": null,
+ "el escalón|teruel": null,
+ "avenida de la malvarrosa, 17, valencia, en la planta baja del hotel malvarrosa plaza by intelier|valencia": null,
+ "amazingdinosaurios|valencia": null,
+ "elpinton|sevilla": null,
+ "gran masala|gijón": null,
+ "plaza félix huarte, iturrama, pamplona|pamplona": {
+  "lat": 42.8041762,
+  "lng": -1.6530365,
+  "direccion": "Plaza Félix Huarte, Pamplona"
+ },
+ "neguri estepona|marbella": null,
+ "cervezasyakka bar|murcia": null
 }

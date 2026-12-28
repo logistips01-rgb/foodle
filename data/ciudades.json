@@ -2,12 +2,17 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 2045
+  "n": 2055
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1055
+  "n": 1061
+ },
+ {
+  "nombre": "Valencia",
+  "slug": "valencia",
+  "n": 943
  },
  {
   "nombre": "Zaragoza",
@@ -15,44 +20,39 @@
   "n": 940
  },
  {
-  "nombre": "Valencia",
-  "slug": "valencia",
-  "n": 931
- },
- {
   "nombre": "Málaga",
   "slug": "malaga",
-  "n": 484
- },
- {
-  "nombre": "Alicante",
-  "slug": "alicante",
-  "n": 374
+  "n": 485
  },
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 372
+  "n": 376
+ },
+ {
+  "nombre": "Alicante",
+  "slug": "alicante",
+  "n": 375
  },
  {
   "nombre": "Bilbao",
   "slug": "bilbao",
-  "n": 346
+  "n": 347
  },
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 245
+  "n": 246
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 136
+  "n": 139
  },
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 127
+  "n": 129
  },
  {
   "nombre": "Granada",
@@ -62,7 +62,7 @@
  {
   "nombre": "Pamplona",
   "slug": "pamplona",
-  "n": 117
+  "n": 118
  },
  {
   "nombre": "Vitoria",
@@ -77,7 +77,7 @@
  {
   "nombre": "San Sebastián",
   "slug": "san-sebastian",
-  "n": 103
+  "n": 105
  },
  {
   "nombre": "Santander",
@@ -107,12 +107,12 @@
  {
   "nombre": "Gijón",
   "slug": "gijon",
-  "n": 71
+  "n": 72
  },
  {
   "nombre": "Vigo",
   "slug": "vigo",
-  "n": 63
+  "n": 64
  },
  {
   "nombre": "Huesca",
@@ -147,7 +147,7 @@
  {
   "nombre": "Valladolid",
   "slug": "valladolid",
-  "n": 54
+  "n": 55
  },
  {
   "nombre": "Tenerife",
@@ -170,6 +170,11 @@
   "n": 45
  },
  {
+  "nombre": "Marbella",
+  "slug": "marbella",
+  "n": 44
+ },
+ {
   "nombre": "Salamanca",
   "slug": "salamanca",
   "n": 44
@@ -177,11 +182,6 @@
  {
   "nombre": "Guadalajara",
   "slug": "guadalajara",
-  "n": 43
- },
- {
-  "nombre": "Marbella",
-  "slug": "marbella",
   "n": 43
  },
  {
@@ -195,24 +195,24 @@
   "n": 40
  },
  {
+  "nombre": "Burgos",
+  "slug": "burgos",
+  "n": 39
+ },
+ {
   "nombre": "Leganés",
   "slug": "leganes",
   "n": 38
  },
  {
-  "nombre": "Burgos",
-  "slug": "burgos",
-  "n": 38
+  "nombre": "Teruel",
+  "slug": "teruel",
+  "n": 37
  },
  {
   "nombre": "Cartagena",
   "slug": "cartagena",
   "n": 37
- },
- {
-  "nombre": "Teruel",
-  "slug": "teruel",
-  "n": 35
  },
  {
   "nombre": "Cáceres",
@@ -232,7 +232,7 @@
  {
   "nombre": "Barakaldo",
   "slug": "barakaldo",
-  "n": 32
+  "n": 33
  },
  {
   "nombre": "Jerez",
@@ -275,6 +275,11 @@
   "n": 26
  },
  {
+  "nombre": "Fuenlabrada",
+  "slug": "fuenlabrada",
+  "n": 24
+ },
+ {
   "nombre": "Fuengirola",
   "slug": "fuengirola",
   "n": 24
@@ -287,11 +292,6 @@
  {
   "nombre": "Jávea",
   "slug": "javea",
-  "n": 23
- },
- {
-  "nombre": "Fuenlabrada",
-  "slug": "fuenlabrada",
   "n": 23
  },
  {
@@ -350,6 +350,16 @@
   "n": 15
  },
  {
+  "nombre": "Getxo",
+  "slug": "getxo",
+  "n": 14
+ },
+ {
+  "nombre": "L'Hospitalet",
+  "slug": "l-hospitalet",
+  "n": 14
+ },
+ {
   "nombre": "Algeciras",
   "slug": "algeciras",
   "n": 14
@@ -367,16 +377,6 @@
  {
   "nombre": "Cuenca",
   "slug": "cuenca",
-  "n": 13
- },
- {
-  "nombre": "L'Hospitalet",
-  "slug": "l-hospitalet",
-  "n": 13
- },
- {
-  "nombre": "Getxo",
-  "slug": "getxo",
   "n": 13
  },
  {
