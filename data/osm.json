@@ -13692,5 +13692,70 @@
   "direccion": "Plaza Félix Huarte, Pamplona"
  },
  "neguri estepona|marbella": null,
- "cervezasyakka bar|murcia": null
+ "cervezasyakka bar|murcia": null,
+ "vilanova dos infantes|ourense": null,
+ "jawharafragrances|talavera de la reina": null,
+ "teatinos|málaga": {
+  "lat": 36.7218843,
+  "lng": -4.4599795,
+  "direccion": "Málaga"
+ },
+ "rrrrrrrrrrrrrrrrata|zaragoza": null,
+ "sorteo express en zaragoza|zaragoza": null,
+ "c/ del azoque, 39, casco antiguo, 50004 zaragoza|zaragoza": null,
+ "calle del doctor casas 9, zaragoza|zaragoza": {
+  "lat": 41.643388,
+  "lng": -0.883649,
+  "direccion": "Calle del Doctor Casas 9, Zaragoza"
+ },
+ "el coloso|zaragoza": null,
+ "espacio joven de fundación ibercaja|zaragoza": null,
+ "espacio expo de zaragoza|zaragoza": null,
+ "c/ sierra, 15, 28901 getafe, madrid|getafe": {
+  "lat": 40.3025913,
+  "lng": -3.7299603,
+  "direccion": "Calle Sierra, Getafe"
+ },
+ "la fernandica|madrid": null,
+ "photoalquimia|madrid": null,
+ "muchacha lab|madrid": null,
+ "icefestival|madrid": null,
+ "c. de jacometrezo, 15, callao, madrid|madrid": null,
+ "complejo el águila|madrid": {
+  "lat": 40.4002062,
+  "lng": -3.6902491,
+  "direccion": "Calle de Ramírez de Prado 3, Madrid"
+ },
+ "c. del general pardiñas, 71|madrid": {
+  "lat": 40.4334645,
+  "lng": -3.6782547,
+  "direccion": "Calle del General Pardiñas 71, Madrid"
+ },
+ "marea bread|madrid": {
+  "lat": 40.488479,
+  "lng": -3.6620264,
+  "direccion": "Calle de Oña, Madrid"
+ },
+ "c. de espartinas, 7 madrid|madrid": null,
+ "calle áncora 12, madrid (atocha)|madrid": null,
+ "martorell|barcelona": null,
+ "carrer masia, 32 — 08758 cervelló (barcelona)|barcelona": null,
+ "wello apartments|sevilla": null,
+ "c/ de sant isidre, 1, riumors (girona)|girona": null,
+ "escorpio|barcelona": null,
+ "climbat la foixarda|barcelona": null,
+ "místico park|madrid": null,
+ "morgan morganrestaurant|valencia": null,
+ "redondo en boca|valencia": {
+  "lat": 39.4763245,
+  "lng": -0.3807488,
+  "direccion": "Calle de Quart 10, Valencia"
+ },
+ "centro coi|sevilla": null,
+ "plataformas yuelai sevilla|sevilla": null,
+ "c/ san felipe, 15 (córdoba)|córdoba": {
+  "lat": 37.8836,
+  "lng": -4.7820675,
+  "direccion": "Calle San Felipe 15, Córdoba"
+ }
 }
