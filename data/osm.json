@@ -13757,5 +13757,81 @@
   "lat": 37.8836,
   "lng": -4.7820675,
   "direccion": "Calle San Felipe 15, Córdoba"
- }
+ },
+ "bodega katxina|vitoria": null,
+ "c/sancho el sabio, 15|vitoria": {
+  "lat": 42.8476812,
+  "lng": -2.6800989,
+  "direccion": "Calle Sancho el Sabio 15, Vitoria"
+ },
+ "c/ virgen de los peligros 5, madrid|madrid": {
+  "lat": 40.4185827,
+  "lng": -3.6996916,
+  "direccion": "Calle de la Aduana, Madrid"
+ },
+ "los 5 sentidos|bermeo": null,
+ "orozko siempre es bien|bilbao": null,
+ "chateau|bilbao": null,
+ "ugo chan|madrid": null,
+ "jaca|jaca": {
+  "lat": 42.5777321,
+  "lng": -0.5384628,
+  "direccion": "Calle Estación, Jaca"
+ },
+ "taberna mitica|benidorm": {
+  "lat": 38.5381355,
+  "lng": -0.1035278,
+  "direccion": "Avenida Estocolmo, Benidorm"
+ },
+ "centro de benidorm|benidorm": {
+  "lat": 38.5436614,
+  "lng": -0.0900285,
+  "direccion": "Benidorm"
+ },
+ "oranensa pastry|alicante": null,
+ "panam lounge|alicante": null,
+ "zenter pilates|orihuela": {
+  "lat": 38.0799753,
+  "lng": -0.9468873,
+  "direccion": "Avenida de la Vega, Orihuela"
+ },
+ "horno pardo|orihuela": null,
+ "tamarindo|alicante": null,
+ "carrer sant roc, 5, villareal (castellón)|castellón": null,
+ "sant mateu|castellón": null,
+ "farigola i menta|valencia": null,
+ "ababol|albacete": {
+  "lat": 38.9888105,
+  "lng": -1.8541162,
+  "direccion": "Calle Calderón de la Barca 14, Albacete"
+ },
+ "malaidea|barcelona": null,
+ "panrís|oviedo": {
+  "lat": 43.3636176,
+  "lng": -5.8525406,
+  "direccion": "Calle Gil de Jaz 3, Oviedo"
+ },
+ "keoki vigo|vigo": null,
+ "forno do camiño|santiago de compostela": null,
+ "calle hernán pérez del pulgar 2, ciudad real|ciudad real": null,
+ "puedes encontrar tekila en|tomares": null,
+ "restaurante la función|jaén": null,
+ "livinghope gospel|murcia": null,
+ "lennasanch|murcia": null,
+ "arctic crab|tenerife": null,
+ "camino del tomillar, 1, zaragoza|zaragoza": {
+  "lat": 41.678568,
+  "lng": -0.969104,
+  "direccion": "Camino Tomillar 1, Zaragoza"
+ },
+ "gym|zaragoza": {
+  "lat": 41.6388575,
+  "lng": -0.8854041,
+  "direccion": "Paseo Cuéllar, Zaragoza"
+ },
+ "20170 usurbil, gipuzkoa|zaragoza": null,
+ "paseo fernando el católico, 51|zaragoza": null,
+ "teruel capital|teruel": null,
+ "amazoniacaies|móstoles": null,
+ "tienen dos locales en madrid|madrid": null
 }
