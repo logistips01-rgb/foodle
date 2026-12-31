@@ -13833,5 +13833,68 @@
  "paseo fernando el católico, 51|zaragoza": null,
  "teruel capital|teruel": null,
  "amazoniacaies|móstoles": null,
- "tienen dos locales en madrid|madrid": null
+ "tienen dos locales en madrid|madrid": null,
+ "lugar|cornellà": null,
+ "colmadowilmot|barcelona": null,
+ "passeig de gràcia 109-111, barcelona|barcelona": {
+  "lat": 41.3967521,
+  "lng": 2.1586902,
+  "direccion": "Passeig de Gràcia 109-111, Barcelona"
+ },
+ "lacaleta102|barcelona": null,
+ "46185 la pobla de vallbona, valencia. #valencia #restaurantesvalencia #comerenvalencia #carne #brasa|valencia": null,
+ "albereda jaume i|valencia": null,
+ "avda escultor ramon inglés, 17|valencia": null,
+ "importante|benidorm": null,
+ "bharat indianrestaurantvalencia|valencia": null,
+ "ccbonaire|valencia": null,
+ "tuasolea es|valencia": null,
+ "28005 madrid)|madrid": {
+  "lat": 40.408474,
+  "lng": -3.7101383,
+  "direccion": "Madrid"
+ },
+ "herbalgem es|madrid": null,
+ "podéis encontrarlas en https|madrid": null,
+ "c/alberique 41, junto al mercado de abastos|valencia": null,
+ "c/ josé ortega y gasset 89, madrid (salamanca)|madrid": {
+  "lat": 40.4298214,
+  "lng": -3.6710408,
+  "direccion": "Calle de José Ortega y Gasset 89, Madrid"
+ },
+ "yuelai sevilla|sevilla": null,
+ "mirage|sevilla": null,
+ "calle amor de dios 29, sevilla|sevilla": {
+  "lat": 37.3968585,
+  "lng": -5.9935971,
+  "direccion": "Calle Amor de Dios, Sevilla"
+ },
+ "calle landaluzea, 1, polígono de júndiz, vitoria-gasteiz|vitoria": {
+  "lat": 42.8426168,
+  "lng": -2.7278358,
+  "direccion": "Calle Landaluzea 1, Vitoria"
+ },
+ "recogida|san sebastián": null,
+ "lastartasdejulita|benidorm": null,
+ "bocados|benidorm": null,
+ "calle concepción, torrevieja|torrevieja": {
+  "lat": 37.9764494,
+  "lng": -0.6827531,
+  "direccion": "Calle Concepción, Torrevieja"
+ },
+ "farini ristorante|altea": null,
+ "recinto ferial de los huertos|orihuela": {
+  "lat": 38.0877651,
+  "lng": -0.9374246,
+  "direccion": "Orihuela"
+ },
+ "bon any nou|barcelona": null,
+ "pasteleria sarobe|pamplona": null,
+ "sarela garden|santiago de compostela": {
+  "lat": 42.8700006,
+  "lng": -8.5689865,
+  "direccion": "Rúa da Codeseira de Vidán 1, Santiago de Compostela"
+ },
+ "palacio reyesmagos almedinilla|córdoba": null,
+ "halconeras|murcia": null
 }

@@ -2,12 +2,12 @@
  {
   "nombre": "Madrid",
   "slug": "madrid",
-  "n": 2086
+  "n": 2090
  },
  {
   "nombre": "Barcelona",
   "slug": "barcelona",
-  "n": 1068
+  "n": 1078
  },
  {
   "nombre": "Zaragoza",
@@ -17,7 +17,7 @@
  {
   "nombre": "Valencia",
   "slug": "valencia",
-  "n": 948
+  "n": 958
  },
  {
   "nombre": "Málaga",
@@ -27,12 +27,12 @@
  {
   "nombre": "Sevilla",
   "slug": "sevilla",
-  "n": 380
+  "n": 385
  },
  {
   "nombre": "Alicante",
   "slug": "alicante",
-  "n": 379
+  "n": 380
  },
  {
   "nombre": "Bilbao",
@@ -42,17 +42,17 @@
  {
   "nombre": "Murcia",
   "slug": "murcia",
-  "n": 250
+  "n": 253
  },
  {
   "nombre": "Córdoba",
   "slug": "cordoba",
-  "n": 141
+  "n": 142
  },
  {
   "nombre": "Benidorm",
   "slug": "benidorm",
-  "n": 131
+  "n": 134
  },
  {
   "nombre": "Granada",
@@ -62,12 +62,12 @@
  {
   "nombre": "Vitoria",
   "slug": "vitoria",
-  "n": 120
+  "n": 122
  },
  {
   "nombre": "Pamplona",
   "slug": "pamplona",
-  "n": 118
+  "n": 119
  },
  {
   "nombre": "Castellón",
@@ -77,7 +77,7 @@
  {
   "nombre": "San Sebastián",
   "slug": "san-sebastian",
-  "n": 107
+  "n": 108
  },
  {
   "nombre": "Santander",
@@ -95,14 +95,14 @@
   "n": 90
  },
  {
-  "nombre": "A Coruña",
-  "slug": "a-coruna",
+  "nombre": "Santiago de Compostela",
+  "slug": "santiago-de-compostela",
   "n": 82
  },
  {
-  "nombre": "Santiago de Compostela",
-  "slug": "santiago-de-compostela",
-  "n": 81
+  "nombre": "A Coruña",
+  "slug": "a-coruna",
+  "n": 82
  },
  {
   "nombre": "Gijón",
@@ -167,7 +167,7 @@
  {
   "nombre": "Orihuela",
   "slug": "orihuela",
-  "n": 47
+  "n": 48
  },
  {
   "nombre": "Marbella",
@@ -265,14 +265,14 @@
   "n": 29
  },
  {
-  "nombre": "Huelva",
-  "slug": "huelva",
+  "nombre": "Torrevieja",
+  "slug": "torrevieja",
   "n": 27
  },
  {
-  "nombre": "Torrevieja",
-  "slug": "torrevieja",
-  "n": 26
+  "nombre": "Huelva",
+  "slug": "huelva",
+  "n": 27
  },
  {
   "nombre": "Fuenlabrada",
@@ -350,6 +350,11 @@
   "n": 15
  },
  {
+  "nombre": "Altea",
+  "slug": "altea",
+  "n": 14
+ },
+ {
   "nombre": "Getxo",
   "slug": "getxo",
   "n": 14
@@ -377,11 +382,6 @@
  {
   "nombre": "Cuenca",
   "slug": "cuenca",
-  "n": 13
- },
- {
-  "nombre": "Altea",
-  "slug": "altea",
   "n": 13
  },
  {
