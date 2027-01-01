@@ -13896,5 +13896,42 @@
   "direccion": "Rúa da Codeseira de Vidán 1, Santiago de Compostela"
  },
  "palacio reyesmagos almedinilla|córdoba": null,
- "halconeras|murcia": null
+ "halconeras|murcia": null,
+ "bistro|zaragoza": {
+  "lat": 41.6506928,
+  "lng": -0.8934629,
+  "direccion": "Calle Madre Sacramento, Zaragoza"
+ },
+ "sexyzebras|zaragoza": null,
+ "chinatown|zaragoza": null,
+ "teatro principal de zaragoza|zaragoza": {
+  "lat": 41.6520494,
+  "lng": -0.8792281,
+  "direccion": "Calle del Coso, Zaragoza"
+ },
+ "conde duque|madrid": {
+  "lat": 40.4281537,
+  "lng": -3.7095167,
+  "direccion": "Calle de Amaniel, Madrid"
+ },
+ "c. de los herreros, 7, 49001 zamora|zamora": {
+  "lat": 41.501646,
+  "lng": -5.7471756,
+  "direccion": "Calle de los Herreros, Zamora"
+ },
+ "room ventura|madrid": null,
+ "calle hortaleza, 63|madrid": {
+  "lat": 40.4239303,
+  "lng": -3.6987127,
+  "direccion": "Calle de Hortaleza 63, Madrid"
+ },
+ "maktuk botanic|madrid": null,
+ "calle josé ortega y gasset, 55|madrid": null,
+ "plac nowy|madrid": null,
+ "baelo|madrid": null,
+ "yaya esam|barcelona": null,
+ "mikel lifestyle|bilbao": null,
+ "elmirador juanlorenzo|alicante": null,
+ "bett munoz|alicante": null,
+ "cuida tupelvis|orihuela": null
 }
