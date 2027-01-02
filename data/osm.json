@@ -13933,5 +13933,34 @@
  "mikel lifestyle|bilbao": null,
  "elmirador juanlorenzo|alicante": null,
  "bett munoz|alicante": null,
- "cuida tupelvis|orihuela": null
+ "cuida tupelvis|orihuela": null,
+ "sport is live|málaga": null,
+ "el palmar|murcia": {
+  "lat": 37.9391241,
+  "lng": -1.1634534,
+  "direccion": "Murcia"
+ },
+ "tarde|talavera de la reina": null,
+ "muxgo|madrid": null,
+ "somos mondo|zaragoza": null,
+ "onda mad|getafe": null,
+ "kurie nikkei|madrid": null,
+ "austral madrid|madrid": {
+  "lat": 40.4111796,
+  "lng": -3.6658984,
+  "direccion": "Calle del Pez Austral, Madrid"
+ },
+ "barcelona cat|barcelona": {
+  "lat": 41.3747034,
+  "lng": 2.1497156,
+  "direccion": "Plaza de España, Barcelona"
+ },
+ "paco meralgo|barcelona": {
+  "lat": 41.3916202,
+  "lng": 2.15248,
+  "direccion": "Carrer de Muntaner 171, Barcelona"
+ },
+ "inspirate|barcelona": null,
+ "bido|a coruña": null,
+ "regalo|jávea": null
 }
